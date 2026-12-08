@@ -1,0 +1,30 @@
+{
+  "file_path": "09_Salads/greek_salad.md",
+  "file_name": "greek_salad.md",
+  "category": "Salads",
+  "subcategory": "",
+  "title": "Classic Greek Salad",
+  "servings": "4",
+  "warning": "",
+  "ingredients": [
+    "4 cups romaine lettuce, chopped",
+    "1 cucumber, diced",
+    "1 cup cherry tomatoes, halved",
+    "1/2 red onion, thinly sliced",
+    "1/2 cup kalamata olives",
+    "1/2 cup feta cheese, cubed",
+    "3 tbsp olive oil",
+    "1 tbsp red wine vinegar",
+    "1 tsp dried oregano",
+    "Salt and pepper to taste"
+  ],
+  "instructions": [
+    "1. Combine lettuce, cucumber, tomatoes, red onion, olives, and feta in a large bowl.",
+    "2. Whisk together olive oil, red wine vinegar, oregano, salt, and pepper.",
+    "3. Drizzle the dressing over the salad and toss gently before serving."
+  ],
+  "notes": "",
+  "estimated_nutrition": "",
+  "alcohol_used": "",
+  "alcohol_version": ""
+}

@@ -1,0 +1,565 @@
+{
+  "category": "Spice Blends and Seasonings",
+  "folder": "00_Spice_Blends_and_Seasonings",
+  "description": "Dry rubs, seasoned salts and spice mixes that keep in the cupboard and turn plain food into dinner.",
+  "count": 20,
+  "recipes": [
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/bbq_dry_rub.md",
+      "file_name": "bbq_dry_rub.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "All-Purpose BBQ Dry Rub",
+      "servings": "About 1 1/4 cups",
+      "warning": "",
+      "ingredients": [
+        "1/2 cup brown sugar",
+        "1/4 cup paprika",
+        "2 tbsp coarse salt",
+        "2 tbsp coarsely ground black pepper",
+        "2 tbsp garlic powder",
+        "1 tbsp onion powder",
+        "1 tbsp mustard powder",
+        "2 tsp cayenne pepper",
+        "1 tsp ground cumin"
+      ],
+      "instructions": [
+        "1. Mix all ingredients in a bowl, pressing out any lumps of brown sugar with the back of a spoon.",
+        "2. Apply a thin, even coat to ribs, brisket, or chicken at least 30 minutes before cooking.",
+        "3. Store in an airtight jar for up to 3 months, since the sugar will harden over time."
+      ],
+      "notes": "For long, slow cooks use a lighter coat, as the sugar can catch and burn over direct heat.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/berbere_spice_mix.md",
+      "file_name": "berbere_spice_mix.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Berbere Spice Mix",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp paprika",
+        "1 tbsp cayenne pepper",
+        "1 tbsp ground coriander",
+        "1 tsp ground cumin",
+        "1 tsp ground cardamom",
+        "1 tsp ground fenugreek",
+        "1/2 tsp ground cinnamon",
+        "1/2 tsp ground allspice",
+        "1/2 tsp ground ginger",
+        "1/2 tsp ground turmeric"
+      ],
+      "instructions": [
+        "1. Stir all the spices together in a bowl until evenly blended.",
+        "2. Store in an airtight jar for up to 4 months.",
+        "3. Fry 1 to 2 tbsp in oil with onions at the start of a stew, or whisk with oil and lemon for a marinade."
+      ],
+      "notes": "The heat level varies a lot between brands of cayenne, so taste a small pinch before deciding how much to use.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/cajun_blackening_seasoning.md",
+      "file_name": "cajun_blackening_seasoning.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Cajun Blackening Seasoning",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "2 tbsp paprika",
+        "1 tbsp garlic powder",
+        "1 tbsp onion powder",
+        "2 tsp dried thyme",
+        "2 tsp dried oregano",
+        "2 tsp cayenne pepper",
+        "2 tsp coarse salt",
+        "2 tsp freshly ground black pepper",
+        "1 tsp white pepper"
+      ],
+      "instructions": [
+        "1. Whisk all ingredients together until uniform in colour.",
+        "2. To blacken, pat fish or chicken dry, coat it evenly with the seasoning, and cook in a very hot cast-iron pan with a little oil until a dark crust forms.",
+        "3. Keep in an airtight jar for up to 6 months."
+      ],
+      "notes": "This blend is salty and hot as written; halve the cayenne for a family-friendly version.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/chili_powder_blend.md",
+      "file_name": "chili_powder_blend.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Homemade Chili Powder Blend",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp paprika",
+        "2 tbsp ancho chili powder",
+        "1 tbsp ground cumin",
+        "1 tbsp garlic powder",
+        "2 tsp dried oregano",
+        "1 tsp onion powder",
+        "1 tsp cayenne pepper",
+        "1/2 tsp ground allspice"
+      ],
+      "instructions": [
+        "1. Stir everything together in a bowl until uniform.",
+        "2. Store in an airtight jar for up to 6 months.",
+        "3. Use it wherever a recipe calls for chili powder, starting with 1 tbsp per pound of meat or beans and adjusting to taste."
+      ],
+      "notes": "Blending your own avoids the salt and anti-caking agents found in many supermarket chili powders.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/chinese_five_spice_blend.md",
+      "file_name": "chinese_five_spice_blend.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Chinese Five-Spice Blend",
+      "servings": "About 5 tbsp",
+      "warning": "",
+      "ingredients": [
+        "1 tbsp ground cinnamon",
+        "1 tbsp ground fennel seed",
+        "1 tbsp ground star anise",
+        "1 tbsp ground Szechuan peppercorns",
+        "1 tbsp ground cloves"
+      ],
+      "instructions": [
+        "1. Combine all five spices in a small bowl and whisk thoroughly.",
+        "2. Press through a fine sieve if the blend looks coarse, then stir again.",
+        "3. Store in a tightly sealed jar for up to a year; the blend is strong, so use it by the quarter teaspoon."
+      ],
+      "notes": "A small pinch is enough for braised pork, duck, or a glaze of soy and honey, and it also works in spice cakes.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/everything_bagel_seasoning.md",
+      "file_name": "everything_bagel_seasoning.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Everything Bagel Seasoning",
+      "servings": "About 3/4 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp sesame seeds",
+        "3 tbsp poppy seeds",
+        "2 tbsp dried minced garlic",
+        "2 tbsp dried minced onion",
+        "1 tbsp flaky sea salt"
+      ],
+      "instructions": [
+        "1. Combine all ingredients in a small bowl and stir until the garlic and onion are evenly spread through the seeds.",
+        "2. Store in an airtight jar for up to 6 months.",
+        "3. Sprinkle over avocado toast, eggs, cucumber slices, or the top of a loaf before baking."
+      ],
+      "notes": "Dried minced garlic and onion, not powder, give the blend its characteristic crunch and bursts of savoury flavour.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/garam_masala_blend.md",
+      "file_name": "garam_masala_blend.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Garam Masala Blend",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp ground coriander",
+        "2 tbsp ground cumin",
+        "1 tbsp ground black pepper",
+        "2 tsp ground cardamom",
+        "2 tsp ground cinnamon",
+        "1 tsp ground cloves",
+        "1 tsp ground nutmeg",
+        "2 dried bay leaves, finely crushed"
+      ],
+      "instructions": [
+        "1. Whisk the ground spices together in a bowl, crushing the bay leaves between your fingers as you add them.",
+        "2. For a stronger blend, toast the whole spices in a dry pan first, cool completely, then grind.",
+        "3. Store in an airtight jar for up to 4 months, adding it near the end of cooking so the aroma stays bright."
+      ],
+      "notes": "Garam masala is a finishing spice rather than a base spice, so it is usually stirred into a dish in the last few minutes of cooking.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/garlic_herb_seasoned_salt.md",
+      "file_name": "garlic_herb_seasoned_salt.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Garlic and Herb Seasoned Salt",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "1/4 cup coarse salt",
+        "2 tbsp garlic powder",
+        "1 tbsp onion powder",
+        "1 tbsp dried parsley",
+        "2 tsp dried thyme",
+        "2 tsp dried oregano",
+        "1 tsp ground black pepper",
+        "1/2 tsp celery seed"
+      ],
+      "instructions": [
+        "1. Stir the salt and dried herbs together, crushing the thyme and oregano lightly with your fingers.",
+        "2. Add the remaining ingredients and mix until the colour is even.",
+        "3. Store in an airtight jar for up to a year and use it in place of plain salt on roast chicken, potatoes, or eggs."
+      ],
+      "notes": "Because the blend already contains salt, season a dish with it first and taste before adding any more.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/herbes_de_provence.md",
+      "file_name": "herbes_de_provence.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Herbes de Provence",
+      "servings": "About 3/4 cup",
+      "warning": "",
+      "ingredients": [
+        "2 tbsp dried thyme",
+        "2 tbsp dried oregano",
+        "1 tbsp dried savory",
+        "1 tbsp dried rosemary",
+        "1 tbsp dried marjoram",
+        "1 tsp dried lavender buds"
+      ],
+      "instructions": [
+        "1. Crumble the rosemary and thyme between your fingers so no needle-like pieces remain.",
+        "2. Stir in the remaining herbs and the lavender.",
+        "3. Store in an airtight jar for up to a year, crushing a little between your palms before each use."
+      ],
+      "notes": "The lavender is optional and should stay subtle; too much turns a savoury roast floral.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/italian_seasoning_blend.md",
+      "file_name": "italian_seasoning_blend.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Italian Seasoning Blend",
+      "servings": "About 2/3 cup",
+      "warning": "",
+      "ingredients": [
+        "2 tbsp dried basil",
+        "2 tbsp dried oregano",
+        "1 tbsp dried parsley",
+        "1 tbsp dried thyme",
+        "1 tsp dried rosemary",
+        "1 tsp dried marjoram",
+        "1/2 tsp red pepper flakes"
+      ],
+      "instructions": [
+        "1. Combine all the herbs in a bowl and mix with your fingers until evenly distributed.",
+        "2. Store in an airtight jar for up to a year.",
+        "3. Use 1 to 2 tsp per cup of sauce, or sprinkle over roasted vegetables and garlic bread."
+      ],
+      "notes": "Crushing the herbs just before use releases more aroma than leaving them whole in the jar.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/jerk_seasoning.md",
+      "file_name": "jerk_seasoning.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Jamaican Jerk Seasoning",
+      "servings": "About 2/3 cup",
+      "warning": "",
+      "ingredients": [
+        "2 tbsp onion powder",
+        "2 tbsp garlic powder",
+        "1 tbsp dried thyme",
+        "1 tbsp ground allspice",
+        "1 tbsp brown sugar",
+        "1 tbsp coarse salt",
+        "2 tsp cayenne pepper",
+        "2 tsp ground black pepper",
+        "2 tsp ground cinnamon",
+        "2 tsp ground nutmeg"
+      ],
+      "instructions": [
+        "1. Whisk all ingredients together until the colour is deep and even.",
+        "2. For a paste, mix 2 tbsp of the blend with 2 tbsp oil, 1 tbsp lime juice, and 1 tsp soy sauce.",
+        "3. Store in an airtight jar for up to 6 months."
+      ],
+      "notes": "Allspice is the backbone of jerk seasoning; do not reduce it, even if the blend smells strong before cooking.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/lemon_pepper_seasoning.md",
+      "file_name": "lemon_pepper_seasoning.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Lemon Pepper Seasoning",
+      "servings": "About 1/3 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp freshly ground black pepper",
+        "2 tbsp dried lemon zest",
+        "1 tbsp fine salt",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "1/2 tsp sugar"
+      ],
+      "instructions": [
+        "1. Make the dried zest by spreading thin strips of lemon peel on a tray and drying them at 200 F for 30 minutes, until brittle; cool, then crush.",
+        "2. Stir the zest with the pepper, salt, garlic powder, onion powder, and sugar.",
+        "3. Store in an airtight jar for up to 3 months, since the citrus aroma fades first."
+      ],
+      "notes": "Use it on fish, roast chicken, or steamed green beans, and add it at the end of cooking so the lemon stays pronounced.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/madras_curry_powder.md",
+      "file_name": "madras_curry_powder.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Madras-Style Curry Powder",
+      "servings": "About 3/4 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp ground coriander",
+        "2 tbsp ground cumin",
+        "1 tbsp ground turmeric",
+        "1 tbsp ground fenugreek",
+        "2 tsp ground black pepper",
+        "1 tsp ground cinnamon",
+        "1 tsp ground cardamom",
+        "1 tsp ground cloves",
+        "1 tsp cayenne pepper",
+        "1 tsp ground mustard"
+      ],
+      "instructions": [
+        "1. Whisk all the spices together in a bowl until fully blended.",
+        "2. For a rounder flavour, toast the blend in a dry pan over low heat for 1 minute, stirring constantly, then cool before jarring.",
+        "3. Store in an airtight jar for up to 4 months."
+      ],
+      "notes": "This is a hotter, more aromatic blend than mild supermarket curry powder, so start with less and add more at the end.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/pumpkin_pie_spice.md",
+      "file_name": "pumpkin_pie_spice.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Pumpkin Pie Spice",
+      "servings": "About 1/3 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp ground cinnamon",
+        "2 tsp ground ginger",
+        "2 tsp ground nutmeg",
+        "1 1/2 tsp ground allspice",
+        "1 1/2 tsp ground cloves"
+      ],
+      "instructions": [
+        "1. Whisk the spices together until the colour is even and no streaks of cinnamon remain.",
+        "2. Store in an airtight jar for up to a year.",
+        "3. Use 1 to 2 tsp in pies, quick breads, lattes, or roasted squash."
+      ],
+      "notes": "Freshly grating the nutmeg makes a noticeable difference, but pre-ground works fine in a pinch.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/ranch_seasoning_mix.md",
+      "file_name": "ranch_seasoning_mix.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Buttermilk Ranch Seasoning Mix",
+      "servings": "About 3/4 cup",
+      "warning": "",
+      "ingredients": [
+        "1/2 cup buttermilk powder",
+        "2 tbsp dried parsley",
+        "2 tsp dried dill",
+        "2 tsp dried chives",
+        "1 tbsp garlic powder",
+        "1 tbsp onion powder",
+        "2 tsp fine salt",
+        "1 tsp ground black pepper"
+      ],
+      "instructions": [
+        "1. Whisk everything together in a bowl, breaking up any clumps of buttermilk powder.",
+        "2. Store in an airtight jar in a cool cupboard for up to 6 months.",
+        "3. To make dressing, whisk 3 tbsp of the mix with 1/2 cup mayonnaise and 1/2 cup buttermilk or milk."
+      ],
+      "notes": "Buttermilk powder is what gives the mix its tang; ordinary milk powder will work but taste noticeably flatter.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/ras_el_hanout.md",
+      "file_name": "ras_el_hanout.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Ras el Hanout",
+      "servings": "About 1/3 cup",
+      "warning": "",
+      "ingredients": [
+        "2 tsp ground cumin",
+        "2 tsp ground coriander",
+        "1 1/2 tsp ground cinnamon",
+        "1 tsp ground ginger",
+        "1 tsp ground turmeric",
+        "1 tsp sweet paprika",
+        "1/2 tsp ground cardamom",
+        "1/2 tsp ground allspice",
+        "1/2 tsp ground nutmeg",
+        "1/4 tsp ground cloves",
+        "1/4 tsp cayenne pepper"
+      ],
+      "instructions": [
+        "1. Whisk all the spices together in a bowl until the colour is even.",
+        "2. Store in an airtight jar for up to 4 months.",
+        "3. Use 1 to 2 tsp per pound of lamb, chicken, or vegetables in tagines and couscous."
+      ],
+      "notes": "Blends vary widely by family and region; this version leans warm and gently sweet rather than hot.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/shawarma_seasoning.md",
+      "file_name": "shawarma_seasoning.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Shawarma Seasoning",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "2 tbsp ground cumin",
+        "2 tbsp ground coriander",
+        "1 tbsp paprika",
+        "2 tsp ground turmeric",
+        "2 tsp garlic powder",
+        "2 tsp coarse salt",
+        "1 tsp ground allspice",
+        "1 tsp ground cinnamon",
+        "1 tsp ground black pepper",
+        "1/2 tsp cayenne pepper"
+      ],
+      "instructions": [
+        "1. Whisk the spices together in a bowl.",
+        "2. For a marinade, mix 2 tbsp of the blend with 3 tbsp olive oil and 1 tbsp lemon juice per pound of chicken or cauliflower.",
+        "3. Store in an airtight jar for up to 6 months."
+      ],
+      "notes": "The blend is designed for thin slices cooked fast over high heat, so it also works well on a sheet pan under the broiler.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/smoked_paprika_garlic_rub.md",
+      "file_name": "smoked_paprika_garlic_rub.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Smoked Paprika and Garlic Rub",
+      "servings": "About 1/2 cup",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp smoked paprika",
+        "2 tbsp garlic powder",
+        "1 tbsp onion powder",
+        "2 tsp brown sugar",
+        "2 tsp coarse salt",
+        "1 tsp ground coriander",
+        "1 tsp ground black pepper",
+        "1/2 tsp cayenne pepper"
+      ],
+      "instructions": [
+        "1. Combine everything in a bowl and stir until no streaks of paprika remain.",
+        "2. Rub generously onto chicken, pork chops, or thick slices of cauliflower, then let sit for 15 minutes before cooking.",
+        "3. Store in an airtight jar away from direct light for up to 6 months."
+      ],
+      "notes": "The brown sugar helps the rub caramelise on the grill; for a very hot grill, use a little less sugar so it does not scorch.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/taco_seasoning.md",
+      "file_name": "taco_seasoning.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Taco Seasoning Blend",
+      "servings": "About 1/3 cup (enough for 3 batches)",
+      "warning": "",
+      "ingredients": [
+        "2 tbsp chili powder",
+        "1 tbsp ground cumin",
+        "2 tsp smoked paprika",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "1 tsp dried oregano",
+        "1 tsp fine salt",
+        "1/2 tsp freshly ground black pepper",
+        "1/4 tsp cayenne pepper"
+      ],
+      "instructions": [
+        "1. Whisk all ingredients together in a small bowl until evenly combined.",
+        "2. Transfer to an airtight jar and store in a cool, dark cupboard for up to 6 months.",
+        "3. Use 2 tbsp of the blend per pound of ground meat or beans, adding it with 1/3 cup water and simmering for 5 minutes."
+      ],
+      "notes": "The cayenne can be doubled for a hotter blend, or left out entirely for a mild version that suits children.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "00_Spice_Blends_and_Seasonings/zaatar_blend.md",
+      "file_name": "zaatar_blend.md",
+      "category": "Spice Blends and Seasonings",
+      "subcategory": "",
+      "title": "Za'atar Blend",
+      "servings": "About 3/4 cup",
+      "warning": "",
+      "ingredients": [
+        "1/4 cup dried thyme",
+        "2 tbsp dried oregano",
+        "2 tbsp sesame seeds",
+        "2 tbsp ground sumac",
+        "1 tsp fine salt"
+      ],
+      "instructions": [
+        "1. Toast the sesame seeds in a dry pan over medium heat for 2 minutes, until golden and fragrant, then tip them onto a plate to cool.",
+        "2. Rub the thyme and oregano between your palms to break up any coarse leaves.",
+        "3. Stir everything together and store in an airtight jar for up to 6 months."
+      ],
+      "notes": "Mix a few spoonfuls with olive oil for a quick bread dip, or dust it over flatbread before baking.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    }
+  ]
+}

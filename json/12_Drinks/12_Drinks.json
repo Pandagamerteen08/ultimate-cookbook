@@ -1,0 +1,543 @@
+{
+  "category": "Drinks",
+  "folder": "12_Drinks",
+  "description": "Non-alcoholic drinks: shakes, teas, lemonades, smoothies and hot drinks.",
+  "count": 21,
+  "recipes": [
+    {
+      "file_path": "12_Drinks/berry_iced_tea.md",
+      "file_name": "berry_iced_tea.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Mixed Berry Iced Tea",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "6 cups water",
+        "6 black tea bags",
+        "1 cup mixed berries, mashed",
+        "1/4 cup sugar or honey",
+        "Lemon slices and ice for serving"
+      ],
+      "instructions": [
+        "1. Bring water to a boil, remove from heat, and steep tea bags for 5 minutes; discard bags.",
+        "2. Stir in mashed berries and sugar while the tea is still warm, then strain out the berry solids.",
+        "3. Chill thoroughly.",
+        "4. Serve over ice with lemon slices."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/berry_smoothie.md",
+      "file_name": "berry_smoothie.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Mixed Berry Smoothie",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 cup frozen mixed berries",
+        "1/2 banana",
+        "1 cup milk or almond milk",
+        "1/2 cup plain Greek yogurt",
+        "1 tsp honey (optional)"
+      ],
+      "instructions": [
+        "1. Combine all ingredients in a blender.",
+        "2. Blend until smooth, adding more liquid if needed to reach desired consistency.",
+        "3. Pour into a glass and enjoy immediately."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/chai_tea_latte.md",
+      "file_name": "chai_tea_latte.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Homemade Chai Tea Latte",
+      "servings": "2",
+      "warning": "",
+      "ingredients": [
+        "2 cups water",
+        "2 black tea bags",
+        "1 cinnamon stick",
+        "4 green cardamom pods, crushed",
+        "1 star anise",
+        "4 whole cloves",
+        "1-inch piece fresh ginger, sliced",
+        "1 cup milk",
+        "2 tbsp honey"
+      ],
+      "instructions": [
+        "1. Bring water to a boil with cinnamon, cardamom, star anise, cloves, and ginger; simmer 10 minutes.",
+        "2. Add the tea bags and steep 5 minutes, then remove.",
+        "3. Warm the milk separately and froth if desired.",
+        "4. Combine the spiced tea with milk and honey, and serve hot."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/classic_milkshake.md",
+      "file_name": "classic_milkshake.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Classic Vanilla Milkshake",
+      "servings": "2",
+      "warning": "",
+      "ingredients": [
+        "3 cups vanilla ice cream",
+        "3/4 cup milk",
+        "1 tsp vanilla extract",
+        "Whipped cream for topping"
+      ],
+      "instructions": [
+        "1. Combine ice cream, milk, and vanilla extract in a blender.",
+        "2. Blend until smooth and thick, adding more milk if needed for desired consistency.",
+        "3. Pour into glasses and top with whipped cream."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/classic_root_beer_float.md",
+      "file_name": "classic_root_beer_float.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Classic Root Beer Float",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 bottle or can root beer",
+        "2 scoops vanilla ice cream"
+      ],
+      "instructions": [
+        "1. Place the ice cream scoops in a tall glass.",
+        "2. Slowly pour the root beer over the ice cream (pour slowly to control the foam).",
+        "3. Serve immediately with a spoon and straw."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/cucumber_mint_cooler.md",
+      "file_name": "cucumber_mint_cooler.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Cucumber Mint Cooler",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "1 cucumber, peeled and chopped",
+        "1/4 cup fresh mint leaves",
+        "3 cups cold water",
+        "2 tbsp lime juice",
+        "2 tbsp honey",
+        "Ice"
+      ],
+      "instructions": [
+        "1. Blend the cucumber, mint, water, lime juice, and honey until smooth.",
+        "2. Strain through a fine sieve for a smoother texture, if desired.",
+        "3. Serve chilled over ice, garnished with extra mint and cucumber slices."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/fresh_squeezed_orange_juice.md",
+      "file_name": "fresh_squeezed_orange_juice.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Fresh-Squeezed Orange Juice",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "8-10 large oranges, halved"
+      ],
+      "instructions": [
+        "1. Juice the oranges using a citrus juicer or reamer.",
+        "2. Strain out seeds and excess pulp if desired.",
+        "3. Serve immediately over ice, or chill for later."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/ginger_turmeric_tonic.md",
+      "file_name": "ginger_turmeric_tonic.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Ginger Turmeric Tonic",
+      "servings": "2",
+      "warning": "",
+      "ingredients": [
+        "2 cups water",
+        "2-inch piece fresh ginger, sliced",
+        "1-inch piece fresh turmeric (or 1/2 tsp ground)",
+        "2 tbsp honey",
+        "2 tbsp lemon juice",
+        "Pinch of black pepper"
+      ],
+      "instructions": [
+        "1. Simmer water with ginger and turmeric for 10-15 minutes.",
+        "2. Strain out the solids.",
+        "3. Stir in honey, lemon juice, and a pinch of black pepper (which helps the body absorb turmeric).",
+        "4. Serve warm or chilled over ice."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/homemade_lemonade.md",
+      "file_name": "homemade_lemonade.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Classic Homemade Lemonade",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 cup fresh lemon juice (about 6-8 lemons)",
+        "3/4 cup sugar (or to taste)",
+        "4 cups cold water",
+        "Ice"
+      ],
+      "instructions": [
+        "1. Combine lemon juice and sugar in a pitcher; stir until sugar dissolves (warming the lemon juice slightly can help).",
+        "2. Add the cold water and stir to combine.",
+        "3. Taste and adjust sweetness or tartness as needed.",
+        "4. Serve over ice, garnished with lemon slices."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/horchata.md",
+      "file_name": "horchata.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Homemade Horchata",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 cup long-grain rice",
+        "1 cinnamon stick",
+        "4 cups water, divided",
+        "1 can (14 oz) sweetened condensed milk",
+        "1 tsp vanilla extract",
+        "Ground cinnamon for garnish"
+      ],
+      "instructions": [
+        "1. Soak the rice and cinnamon stick in 2 cups of the water overnight (or at least 4 hours).",
+        "2. Blend the soaked rice mixture until as smooth as possible, then strain through a fine cloth or sieve, discarding solids.",
+        "3. Stir in the remaining water, condensed milk, and vanilla.",
+        "4. Chill thoroughly and serve over ice, garnished with a dusting of cinnamon."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/hot_apple_cider.md",
+      "file_name": "hot_apple_cider.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Hot Spiced Apple Cider",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "8 cups apple cider",
+        "2 cinnamon sticks",
+        "1 orange, sliced",
+        "6 whole cloves",
+        "1 star anise"
+      ],
+      "instructions": [
+        "1. Combine all ingredients in a large pot.",
+        "2. Bring to a gentle simmer over medium heat and simmer 20-30 minutes to let the spices infuse.",
+        "3. Strain if desired and serve warm, garnished with a cinnamon stick or orange slice."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/hot_chocolate.md",
+      "file_name": "hot_chocolate.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Classic Homemade Hot Chocolate",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 cups milk",
+        "1/2 cup dark chocolate, chopped",
+        "2 tbsp cocoa powder",
+        "3 tbsp sugar",
+        "1/2 tsp vanilla extract",
+        "Whipped cream and marshmallows for topping"
+      ],
+      "instructions": [
+        "1. Heat milk in a saucepan over medium heat until steaming (do not boil).",
+        "2. Whisk in chopped chocolate, cocoa powder, and sugar until melted and smooth.",
+        "3. Stir in vanilla extract.",
+        "4. Pour into mugs and top with whipped cream and marshmallows."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/iced_chai_concentrate.md",
+      "file_name": "iced_chai_concentrate.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Iced Chai Concentrate",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "4 cups water",
+        "6 black tea bags",
+        "2 cinnamon sticks",
+        "8 green cardamom pods, crushed",
+        "1 tbsp fresh ginger, sliced",
+        "6 whole cloves",
+        "1/2 cup honey or sugar",
+        "Milk of choice for serving"
+      ],
+      "instructions": [
+        "1. Bring water to a boil with cinnamon, cardamom, ginger, and cloves; simmer 15 minutes.",
+        "2. Add the tea bags and steep 5-7 minutes, then remove and discard.",
+        "3. Stir in honey while still warm.",
+        "4. Cool and refrigerate the concentrate; mix with milk and ice to serve."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/iced_coffee.md",
+      "file_name": "iced_coffee.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Homemade Iced Coffee",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 cup strong brewed coffee, cooled",
+        "Ice cubes",
+        "1/4 cup milk or milk of choice",
+        "1-2 tsp sweetener of choice (optional)"
+      ],
+      "instructions": [
+        "1. Brew coffee and let it cool to room temperature (or refrigerate for a few hours).",
+        "2. Fill a glass with ice cubes.",
+        "3. Pour the coffee over the ice, add milk and sweetener if desired, and stir."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/iced_matcha_latte.md",
+      "file_name": "iced_matcha_latte.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Iced Matcha Latte",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 tsp matcha powder",
+        "2 tbsp hot water",
+        "1 cup milk of choice",
+        "1-2 tbsp simple syrup or honey",
+        "Ice"
+      ],
+      "instructions": [
+        "1. Whisk the matcha powder with hot water until smooth and frothy (a small whisk or bamboo whisk works best).",
+        "2. Fill a glass with ice and pour in the milk.",
+        "3. Pour the matcha mixture over the milk and sweeten with syrup or honey to taste.",
+        "4. Stir before drinking."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/mango_lassi.md",
+      "file_name": "mango_lassi.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Mango Lassi",
+      "servings": "2",
+      "warning": "",
+      "ingredients": [
+        "2 cups ripe mango, chopped (fresh or frozen)",
+        "1 cup plain yogurt",
+        "1/4 cup milk",
+        "2 tbsp honey or sugar",
+        "Pinch of ground cardamom"
+      ],
+      "instructions": [
+        "1. Combine all ingredients in a blender.",
+        "2. Blend until smooth and creamy, adding more milk if needed to reach desired consistency.",
+        "3. Serve chilled, optionally garnished with a pinch of extra cardamom."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/protein_banana_shake.md",
+      "file_name": "protein_banana_shake.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Banana Protein Shake",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 scoop whey protein isolate",
+        "1 cup unsweetened almond milk",
+        "1/2 small banana",
+        "Ice cubes"
+      ],
+      "instructions": [
+        "1. Add all ingredients to a blender.",
+        "2. Blend on high until smooth and creamy.",
+        "3. Pour into a glass and serve immediately."
+      ],
+      "notes": "Half a small banana adds about 12g carbs and 6g natural sugar — great pre- or post-workout fuel that still fits a low-carb day.",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/shirley_temple.md",
+      "file_name": "shirley_temple.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Classic Shirley Temple (Non-Alcoholic)",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 cup ginger ale",
+        "2 tbsp grenadine",
+        "Maraschino cherries for garnish",
+        "Ice"
+      ],
+      "instructions": [
+        "1. Fill a glass with ice.",
+        "2. Pour in the ginger ale, then add grenadine and stir gently (it will sink and create a gradient).",
+        "3. Garnish with maraschino cherries and serve with a straw."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/sparkling_lemonade.md",
+      "file_name": "sparkling_lemonade.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Sparkling Fruit Lemonade",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 cup fresh lemon juice",
+        "3/4 cup sugar",
+        "2 cups cold water",
+        "2 cups sparkling water or club soda",
+        "1 cup mixed berries",
+        "Ice and mint for garnish"
+      ],
+      "instructions": [
+        "1. Combine lemon juice and sugar in a pitcher, stirring until sugar dissolves.",
+        "2. Add the cold water and stir to combine.",
+        "3. Just before serving, add the sparkling water and berries.",
+        "4. Serve over ice, garnished with fresh mint."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/vanilla_iced_coffee_sweet_cream.md",
+      "file_name": "vanilla_iced_coffee_sweet_cream.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Sweet Cream Vanilla Iced Coffee",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 cup strong brewed coffee, chilled",
+        "Ice",
+        "1/4 cup heavy cream",
+        "2 tbsp sweetened condensed milk",
+        "1/2 tsp vanilla extract"
+      ],
+      "instructions": [
+        "1. Whisk together heavy cream, condensed milk, and vanilla for the sweet cream.",
+        "2. Fill a glass with ice and pour in the chilled coffee.",
+        "3. Top with the sweet cream and stir before drinking."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "12_Drinks/watermelon_agua_fresca.md",
+      "file_name": "watermelon_agua_fresca.md",
+      "category": "Drinks",
+      "subcategory": "",
+      "title": "Watermelon Agua Fresca",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "6 cups cubed watermelon, seeded",
+        "3 cups cold water",
+        "3 tbsp lime juice",
+        "2 tbsp sugar (optional)",
+        "Fresh mint for garnish"
+      ],
+      "instructions": [
+        "1. Blend the watermelon until smooth.",
+        "2. Strain through a fine sieve if a smoother texture is desired.",
+        "3. Stir in water, lime juice, and sugar if using.",
+        "4. Chill and serve over ice, garnished with fresh mint."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    }
+  ]
+}

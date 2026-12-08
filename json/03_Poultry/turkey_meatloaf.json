@@ -1,0 +1,31 @@
+{
+  "file_path": "03_Poultry/turkey_meatloaf.md",
+  "file_name": "turkey_meatloaf.md",
+  "category": "Poultry",
+  "subcategory": "",
+  "title": "Turkey Meatloaf",
+  "servings": "6",
+  "warning": "",
+  "ingredients": [
+    "2 lbs ground turkey",
+    "1 cup breadcrumbs",
+    "2 eggs",
+    "1/2 cup milk",
+    "1/2 onion, diced",
+    "1/3 cup ketchup, divided",
+    "1 tsp garlic powder",
+    "Salt and pepper",
+    "2 tbsp brown sugar"
+  ],
+  "instructions": [
+    "1. Preheat oven to 350°F (175°C).",
+    "2. Mix ground turkey, breadcrumbs, eggs, milk, onion, half the ketchup, garlic powder, salt, and pepper.",
+    "3. Shape into a loaf in a baking dish or loaf pan.",
+    "4. Mix remaining ketchup with brown sugar and spread over the top.",
+    "5. Bake for 55-65 minutes until internal temp reaches 165°F (74°C)."
+  ],
+  "notes": "",
+  "estimated_nutrition": "",
+  "alcohol_used": "",
+  "alcohol_version": ""
+}

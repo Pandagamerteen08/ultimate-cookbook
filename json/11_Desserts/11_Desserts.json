@@ -1,0 +1,665 @@
+{
+  "category": "Desserts",
+  "folder": "11_Desserts",
+  "description": "Classic desserts: puddings, cheesecakes, crisps and more.",
+  "count": 23,
+  "recipes": [
+    {
+      "file_path": "11_Desserts/apple_crisp.md",
+      "file_name": "apple_crisp.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Apple Crisp",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "6 apples, peeled and sliced",
+        "1 tbsp lemon juice",
+        "3/4 cup brown sugar, divided",
+        "1 tsp cinnamon",
+        "1 cup rolled oats",
+        "3/4 cup flour",
+        "1/2 cup cold butter, cubed"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C).",
+        "2. Toss sliced apples with lemon juice, 1/4 cup brown sugar, and cinnamon; spread in a baking dish.",
+        "3. In a bowl, combine oats, flour, and remaining brown sugar. Cut in the cold butter with a fork or your fingers until crumbly.",
+        "4. Sprinkle the topping evenly over the apples.",
+        "5. Bake for 40-45 minutes until the top is golden and the apples are bubbling.",
+        "6. Serve warm, optionally with vanilla ice cream."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/apple_pie.md",
+      "file_name": "apple_pie.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Apple Pie",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 batch all-butter pie dough (double crust)",
+        "6 apples, peeled and sliced",
+        "3/4 cup sugar",
+        "2 tbsp flour",
+        "1 tsp cinnamon",
+        "1/4 tsp nutmeg",
+        "1 tbsp lemon juice",
+        "1 egg (for egg wash)"
+      ],
+      "instructions": [
+        "1. Preheat oven to 425°F (220°C). Toss apples with sugar, flour, cinnamon, nutmeg, and lemon juice.",
+        "2. Roll out half the dough and line a pie dish. Fill with the apple mixture.",
+        "3. Roll out the remaining dough and place over the top, crimping the edges and cutting a few vents (or lattice the top).",
+        "4. Brush with egg wash and bake 20 minutes at 425°F, then reduce to 375°F (190°C) and bake 35-40 more minutes until golden and bubbly."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/banana_bread.md",
+      "file_name": "banana_bread.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Banana Bread",
+      "servings": "1 loaf (10 slices)",
+      "warning": "",
+      "ingredients": [
+        "3 ripe bananas, mashed",
+        "1/3 cup melted butter",
+        "3/4 cup sugar",
+        "1 egg, beaten",
+        "1 tsp vanilla extract",
+        "1 tsp baking soda",
+        "Pinch of salt",
+        "1 1/2 cups all-purpose flour"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C) and grease a loaf pan.",
+        "2. Mix the mashed bananas with melted butter in a large bowl.",
+        "3. Stir in sugar, egg, and vanilla.",
+        "4. Sprinkle baking soda and salt over the mixture and stir in, then fold in the flour until just combined.",
+        "5. Pour the batter into the prepared loaf pan.",
+        "6. Bake for 55-60 minutes until a toothpick inserted in the center comes out clean.",
+        "7. Cool in the pan for 10 minutes, then transfer to a wire rack."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/brownies.md",
+      "file_name": "brownies.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Fudgy Chocolate Brownies",
+      "servings": "16 squares",
+      "warning": "",
+      "ingredients": [
+        "1/2 cup butter, melted",
+        "1 cup sugar",
+        "2 eggs",
+        "1 tsp vanilla extract",
+        "1/3 cup cocoa powder",
+        "1/2 cup all-purpose flour",
+        "1/4 tsp salt",
+        "1/4 tsp baking powder"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C) and line an 8x8-inch pan with parchment paper.",
+        "2. Mix melted butter and sugar together, then beat in eggs and vanilla.",
+        "3. Stir in cocoa powder, flour, salt, and baking powder until just combined.",
+        "4. Pour batter into the prepared pan and spread evenly.",
+        "5. Bake for 20-25 minutes until a toothpick comes out with a few moist crumbs.",
+        "6. Cool completely before cutting into squares."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/carrot_cake.md",
+      "file_name": "carrot_cake.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Carrot Cake with Cream Cheese Frosting",
+      "servings": "12",
+      "warning": "",
+      "ingredients": [
+        "2 cups flour",
+        "2 tsp baking soda",
+        "2 tsp cinnamon",
+        "1/2 tsp salt",
+        "4 eggs",
+        "1.5 cups oil",
+        "2 cups sugar",
+        "3 cups grated carrots",
+        "1 cup chopped walnuts",
+        "8 oz cream cheese, softened",
+        "1/2 cup butter, softened",
+        "4 cups powdered sugar",
+        "1 tsp vanilla extract"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C) and grease two 9-inch round cake pans.",
+        "2. Whisk together flour, baking soda, cinnamon, and salt.",
+        "3. In a separate bowl, whisk eggs, oil, and sugar, then fold in the dry ingredients.",
+        "4. Stir in the grated carrots and walnuts.",
+        "5. Divide between the pans and bake 30-35 minutes until a toothpick comes out clean. Cool completely.",
+        "6. Beat cream cheese and butter until smooth, then gradually beat in powdered sugar and vanilla.",
+        "7. Frost the cooled cake layers."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/chocolate_chip_cookies.md",
+      "file_name": "chocolate_chip_cookies.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Chocolate Chip Cookies",
+      "servings": "24 cookies",
+      "warning": "",
+      "ingredients": [
+        "2 1/4 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp salt",
+        "1 cup butter, softened",
+        "3/4 cup granulated sugar",
+        "3/4 cup brown sugar",
+        "2 eggs",
+        "2 tsp vanilla extract",
+        "2 cups chocolate chips"
+      ],
+      "instructions": [
+        "1. Preheat oven to 375°F (190°C).",
+        "2. Whisk together flour, baking soda, and salt in a bowl.",
+        "3. In a separate large bowl, cream together butter and both sugars until light and fluffy.",
+        "4. Beat in eggs and vanilla, then gradually mix in the dry ingredients.",
+        "5. Fold in the chocolate chips.",
+        "6. Drop rounded tablespoons of dough onto ungreased baking sheets.",
+        "7. Bake for 9-11 minutes until edges are golden. Cool on the sheet for 2 minutes before transferring to a wire rack."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/chocolate_lava_cake.md",
+      "file_name": "chocolate_lava_cake.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Molten Chocolate Lava Cakes",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 oz dark chocolate, chopped",
+        "1/2 cup butter",
+        "1 cup powdered sugar",
+        "2 eggs plus 2 egg yolks",
+        "1/2 tsp vanilla extract",
+        "1/3 cup flour"
+      ],
+      "instructions": [
+        "1. Preheat oven to 425°F (220°C) and grease 4 ramekins.",
+        "2. Melt chocolate and butter together until smooth.",
+        "3. Whisk in powdered sugar, then eggs, egg yolks, and vanilla.",
+        "4. Fold in the flour until just combined.",
+        "5. Divide among the ramekins and bake for 12-14 minutes until the edges are set but the center is still soft.",
+        "6. Let cool 1 minute, then invert onto plates and serve immediately."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/chocolate_mousse.md",
+      "file_name": "chocolate_mousse.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Chocolate Mousse",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "8 oz dark chocolate, melted and cooled",
+        "4 eggs, separated",
+        "1/4 cup sugar",
+        "1 cup heavy cream, whipped to soft peaks"
+      ],
+      "instructions": [
+        "1. Whisk egg yolks into the cooled melted chocolate until smooth.",
+        "2. Beat egg whites with sugar to stiff peaks.",
+        "3. Gently fold a third of the egg whites into the chocolate to lighten, then fold in the rest.",
+        "4. Fold in the whipped cream.",
+        "5. Divide among cups and chill for at least 2 hours before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/classic_cheesecake.md",
+      "file_name": "classic_cheesecake.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic New York Cheesecake",
+      "servings": "10",
+      "warning": "",
+      "ingredients": [
+        "2 cups graham cracker crumbs",
+        "1/2 cup melted butter",
+        "4 (8 oz) blocks cream cheese, softened",
+        "1 cup sugar",
+        "4 eggs",
+        "1 tsp vanilla extract",
+        "1/2 cup sour cream"
+      ],
+      "instructions": [
+        "1. Preheat oven to 325°F (165°C). Mix graham cracker crumbs with melted butter and press into the bottom of a springform pan.",
+        "2. Beat the cream cheese and sugar together until smooth.",
+        "3. Add eggs one at a time, beating well after each addition. Mix in vanilla and sour cream.",
+        "4. Pour the filling over the crust.",
+        "5. Bake for 55-65 minutes until the center is just set but still slightly jiggly.",
+        "6. Cool completely, then refrigerate at least 4 hours (preferably overnight) before slicing."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/classic_flan.md",
+      "file_name": "classic_flan.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Flan (Caramel Custard)",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "3/4 cup sugar (for the caramel)",
+        "1 can (14 oz) sweetened condensed milk",
+        "1 can (12 oz) evaporated milk",
+        "5 eggs",
+        "1 tbsp vanilla",
+        "Pinch of salt"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C). Melt the sugar in a pan over medium heat until amber and pour into a 9-inch cake pan, tilting to coat.",
+        "2. Blend the condensed milk, evaporated milk, eggs, vanilla, and salt until smooth and strain over the caramel.",
+        "3. Set the pan in a larger pan of hot water and bake 50-60 minutes until set with a slight jiggle.",
+        "4. Chill at least 4 hours, run a knife around the edge, and invert onto a plate."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/creamy_stovetop_rice_pudding.md",
+      "file_name": "creamy_stovetop_rice_pudding.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Creamy Stovetop Rice Pudding",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1/2 cup short-grain or Arborio rice",
+        "4 cups whole milk",
+        "1/3 cup sugar",
+        "1/4 tsp salt",
+        "1 cinnamon stick",
+        "1 tsp vanilla",
+        "1/2 cup raisins (optional)",
+        "Ground cinnamon for serving"
+      ],
+      "instructions": [
+        "1. Combine the rice, milk, sugar, salt, and cinnamon stick in a heavy pot and bring to a gentle simmer.",
+        "2. Cook 35-45 minutes, stirring often, until thick and creamy.",
+        "3. Remove the cinnamon stick, stir in the vanilla and raisins, and serve warm or chilled with cinnamon on top."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/creme_brulee.md",
+      "file_name": "creme_brulee.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Crème Brûlée",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "2 cups heavy cream",
+        "1 vanilla bean (or 1 tsp vanilla extract)",
+        "5 egg yolks",
+        "1/3 cup sugar,",
+        "plus extra for topping"
+      ],
+      "instructions": [
+        "1. Preheat oven to 325°F (163°C). Heat cream with the vanilla bean (or extract) until just simmering.",
+        "2. Whisk egg yolks and sugar together, then slowly whisk in the warm cream.",
+        "3. Strain and divide among ramekins. Place in a water bath and bake 35-40 minutes until just set with a slight jiggle.",
+        "4. Chill for at least 2 hours.",
+        "5. Before serving, sprinkle a thin layer of sugar on top and caramelize with a kitchen torch or under a broiler."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/dark_chocolate_protein_mousse.md",
+      "file_name": "dark_chocolate_protein_mousse.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Dark Chocolate Protein Cottage Mousse",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1/2 cup 1% low-fat cottage cheese",
+        "1 tbsp unsweetened dark cocoa powder",
+        "1 tbsp zero-calorie liquid sweetener",
+        "1/4 tsp vanilla extract"
+      ],
+      "instructions": [
+        "1. Add all ingredients to a blender or small food processor.",
+        "2. Blend on high until completely silky with no graininess.",
+        "3. Chill for 10 minutes before eating."
+      ],
+      "notes": "",
+      "estimated_nutrition": "~100 kcal | Protein: 15g | Fat: 1.5g | Carbs: 5g | Sugar: 3g | Sodium: 320mg",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/homemade_chocolate_pudding.md",
+      "file_name": "homemade_chocolate_pudding.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Homemade Chocolate Pudding",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "1/2 cup sugar",
+        "1/4 cup cocoa powder",
+        "3 tbsp cornstarch",
+        "1/4 tsp salt",
+        "2.5 cups whole milk",
+        "2 oz bittersweet chocolate, chopped",
+        "1 tbsp butter",
+        "1 tsp vanilla"
+      ],
+      "instructions": [
+        "1. Whisk the sugar, cocoa, cornstarch, and salt in a saucepan, then whisk in the milk.",
+        "2. Cook over medium heat, whisking, until thick and bubbling, 6-8 minutes; cook 1 minute more.",
+        "3. Off the heat, stir in the chocolate, butter, and vanilla until smooth.",
+        "4. Press plastic wrap onto the surface and chill at least 2 hours."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/key_lime_pie.md",
+      "file_name": "key_lime_pie.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Key Lime Pie",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1.5 cups graham cracker crumbs",
+        "1/3 cup melted butter",
+        "3 egg yolks",
+        "1 can (14 oz) sweetened condensed milk",
+        "1/2 cup key lime juice",
+        "1 cup heavy cream, whipped (for topping)"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C). Mix graham cracker crumbs with melted butter and press into a pie dish.",
+        "2. Bake the crust 8-10 minutes, then let cool slightly.",
+        "3. Whisk egg yolks, condensed milk, and lime juice together until smooth.",
+        "4. Pour into the crust and bake 15 minutes until just set.",
+        "5. Cool completely, then chill for at least 3 hours. Top with whipped cream before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/lemon_bars.md",
+      "file_name": "lemon_bars.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Lemon Bars",
+      "servings": "16 bars",
+      "warning": "",
+      "ingredients": [
+        "1 cup flour",
+        "1/4 cup powdered sugar",
+        "1/2 cup cold butter, cubed",
+        "4 eggs",
+        "1.5 cups sugar",
+        "1/3 cup lemon juice",
+        "1/4 cup flour (for filling)",
+        "Powdered sugar for dusting"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C). Mix 1 cup flour and powdered sugar, then cut in the butter until crumbly. Press into a baking pan and bake 15-18 minutes until lightly golden.",
+        "2. Whisk eggs, sugar, lemon juice, and 1/4 cup flour together, then pour over the hot crust.",
+        "3. Bake 20-25 more minutes until the filling is set.",
+        "4. Cool completely, dust with powdered sugar, and cut into bars."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/no_bake_cheesecake.md",
+      "file_name": "no_bake_cheesecake.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "No-Bake Cheesecake",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1.5 cups graham cracker crumbs",
+        "1/3 cup melted butter",
+        "16 oz cream cheese, softened",
+        "1 cup powdered sugar",
+        "1 tsp vanilla extract",
+        "1.5 cups heavy cream, whipped to stiff peaks",
+        "Fresh berries for topping"
+      ],
+      "instructions": [
+        "1. Mix graham cracker crumbs with melted butter and press into a springform pan; chill 15 minutes.",
+        "2. Beat cream cheese, powdered sugar, and vanilla until smooth.",
+        "3. Fold in the whipped cream gently until fully combined.",
+        "4. Spread over the crust and chill for at least 4 hours, or overnight.",
+        "5. Top with fresh berries before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/peanut_butter_cookies.md",
+      "file_name": "peanut_butter_cookies.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Peanut Butter Cookies",
+      "servings": "24 cookies",
+      "warning": "",
+      "ingredients": [
+        "1 cup peanut butter",
+        "1 cup sugar",
+        "1 egg",
+        "1 tsp baking soda",
+        "1/4 tsp salt"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C).",
+        "2. Mix peanut butter, sugar, egg, baking soda, and salt until well combined.",
+        "3. Roll into balls and place on a lined baking sheet, then press with a fork to make a crisscross pattern.",
+        "4. Bake for 10-12 minutes until set. Cool on the sheet a few minutes before transferring."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/rice_krispie_treats.md",
+      "file_name": "rice_krispie_treats.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Rice Krispie Treats",
+      "servings": "16 squares",
+      "warning": "",
+      "ingredients": [
+        "3 tbsp butter",
+        "1 bag (10 oz) mini marshmallows",
+        "6 cups crisp rice cereal",
+        "Pinch of salt"
+      ],
+      "instructions": [
+        "1. Melt the butter in a large pot over low heat.",
+        "2. Add the marshmallows and salt, stirring until completely melted and smooth.",
+        "3. Remove from heat and stir in the rice cereal until evenly coated.",
+        "4. Press the mixture into a greased 9x13-inch pan using a greased spatula or wax paper.",
+        "5. Let cool completely before cutting into squares."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/snickerdoodles.md",
+      "file_name": "snickerdoodles.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Snickerdoodles",
+      "servings": "24 cookies",
+      "warning": "",
+      "ingredients": [
+        "2.75 cups flour",
+        "2 tsp cream of tartar",
+        "1 tsp baking soda",
+        "1/2 tsp salt",
+        "1 cup butter, softened",
+        "1.5 cups sugar",
+        "2 eggs",
+        "2 tbsp sugar mixed with 2 tsp cinnamon (for rolling)"
+      ],
+      "instructions": [
+        "1. Preheat oven to 400°F (200°C).",
+        "2. Whisk together flour, cream of tartar, baking soda, and salt.",
+        "3. Cream butter and sugar until fluffy, then beat in eggs.",
+        "4. Gradually mix in the dry ingredients.",
+        "5. Roll dough into balls and roll in the cinnamon-sugar mixture.",
+        "6. Bake for 8-10 minutes until set but still soft in the center."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/strawberry_shortcake.md",
+      "file_name": "strawberry_shortcake.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Classic Strawberry Shortcake",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 batch classic scones (or shortcake biscuits)",
+        "4 cups strawberries, sliced",
+        "1/4 cup sugar",
+        "1.5 cups heavy cream, whipped to soft peaks with 2 tbsp sugar"
+      ],
+      "instructions": [
+        "1. Toss the sliced strawberries with sugar and let macerate for 20-30 minutes until juicy.",
+        "2. Split the shortcakes or scones in half.",
+        "3. Layer strawberries and whipped cream between and on top of each shortcake.",
+        "4. Serve immediately."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "11_Desserts/tiramisu_style_pudding.md",
+      "file_name": "tiramisu_style_pudding.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "No-Bake Tiramisu-Style Pudding Cups",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 cup mascarpone (or cream cheese)",
+        "1 cup heavy cream, whipped to soft peaks",
+        "1/3 cup sugar",
+        "1 cup strong brewed coffee, cooled",
+        "1 package ladyfinger cookies",
+        "Cocoa powder for dusting"
+      ],
+      "instructions": [
+        "1. Beat mascarpone with sugar until smooth, then fold in the whipped cream.",
+        "2. Quickly dip ladyfingers in the cooled coffee and layer in the bottom of cups.",
+        "3. Top with a layer of the mascarpone mixture, then repeat layers.",
+        "4. Dust with cocoa powder and chill for at least 2 hours before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": "A traditional version of this dish that uses alcohol is in `50_With_Alcohol/Desserts/classic_tiramisu_alcohol.md`."
+    },
+    {
+      "file_path": "11_Desserts/whipped_greek_yogurt.md",
+      "file_name": "whipped_greek_yogurt.md",
+      "category": "Desserts",
+      "subcategory": "",
+      "title": "Whipped Cinnamon Vanilla Greek Yogurt",
+      "servings": "1",
+      "warning": "",
+      "ingredients": [
+        "1 cup nonfat plain Greek yogurt",
+        "1 tbsp powdered stevia or monk fruit sweetener",
+        "1/2 tsp ground cinnamon",
+        "1/2 tsp vanilla extract"
+      ],
+      "instructions": [
+        "1. Combine all ingredients in a bowl.",
+        "2. Whisk vigorously for about 1 minute until fluffy and smooth.",
+        "3. Serve immediately or chill briefly first."
+      ],
+      "notes": "",
+      "estimated_nutrition": "~130 kcal | Protein: 22g | Fat: 0g | Carbs: 6g | Sugar: 4g | Sodium: 65mg",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    }
+  ]
+}

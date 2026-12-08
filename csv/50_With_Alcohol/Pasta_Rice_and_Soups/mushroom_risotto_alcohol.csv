@@ -1,0 +1,32 @@
+file_path,file_name,category,subcategory,title,servings,warning,ingredients,instructions,notes,estimated_nutrition,alcohol_used,alcohol_version,raw_markdown
+50_With_Alcohol/Pasta_Rice_and_Soups/mushroom_risotto_alcohol.md,mushroom_risotto_alcohol.md,With Alcohol,Pasta Rice and Soups,Mushroom Risotto (Risotto ai Funghi) (With Alcohol),4,"CONTAINS ALCOHOL: optional in this recipe, but this version includes it.","- 1.5 cups Arborio rice - 1 lb mixed mushrooms, sliced - 5 cups warm chicken or vegetable stock - 1/2 cup dry white wine (ALCOHOL) - 1 onion, finely diced - 3 tbsp butter - 1/2 cup grated Parmesan - 2 tbsp olive oil - Salt and pepper","1. Sauté the mushrooms in the oil over high heat until browned; set aside. 2. Melt half the butter, cook the onion until translucent, add the rice, and toast 1-2 minutes. 3. Add the wine and stir until absorbed, then add the warm stock a ladle at a time, stirring, about 20-25 minutes. 4. Stir in the mushrooms, remaining butter, and Parmesan; season.",,,"- 1/2 cup dry white wine (optional) - How it cooks: the wine is stirred in and absorbed during about 20 minutes of cooking, so most of the alcohol cooks off; extra stock works in its place - Alcohol-free version of this dish: `20_Italian_Pasta_Mains/risotto_ai_funghi.md`",,"# Mushroom Risotto (Risotto ai Funghi) (With Alcohol)
+
+> **WARNING: CONTAINS ALCOHOL: optional in this recipe, but this version includes it.**
+
+**Servings:** 4
+
+## Alcohol Used
+
+- 1/2 cup dry white wine (optional)
+- How it cooks: the wine is stirred in and absorbed during about 20 minutes of cooking, so most of the alcohol cooks off; extra stock works in its place
+- Alcohol-free version of this dish: `20_Italian_Pasta_Mains/risotto_ai_funghi.md`
+
+## Ingredients
+
+- 1.5 cups Arborio rice
+- 1 lb mixed mushrooms, sliced
+- 5 cups warm chicken or vegetable stock
+- 1/2 cup dry white wine (ALCOHOL)
+- 1 onion, finely diced
+- 3 tbsp butter
+- 1/2 cup grated Parmesan
+- 2 tbsp olive oil
+- Salt and pepper
+
+## Instructions
+
+1. Sauté the mushrooms in the oil over high heat until browned; set aside.
+2. Melt half the butter, cook the onion until translucent, add the rice, and toast 1-2 minutes.
+3. Add the wine and stir until absorbed, then add the warm stock a ladle at a time, stirring, about 20-25 minutes.
+4. Stir in the mushrooms, remaining butter, and Parmesan; season.
+"

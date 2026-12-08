@@ -1,0 +1,29 @@
+{
+  "file_path": "50_With_Alcohol/Seafood/moules_mariniere_alcohol.md",
+  "file_name": "moules_mariniere_alcohol.md",
+  "category": "With Alcohol",
+  "subcategory": "Seafood",
+  "title": "Moules Marinière (With Alcohol)",
+  "servings": "4",
+  "warning": "CONTAINS ALCOHOL: this recipe REQUIRES it.",
+  "ingredients": [
+    "2 lbs mussels, scrubbed and debearded",
+    "2 tbsp butter",
+    "2 shallots, minced",
+    "3 cloves garlic, minced",
+    "1 cup dry white wine (ALCOHOL)",
+    "1/4 cup heavy cream",
+    "2 tbsp chopped parsley",
+    "Crusty bread"
+  ],
+  "instructions": [
+    "1. Cook the shallots and garlic in the butter 2-3 minutes.",
+    "2. Add the wine and boil 1-2 minutes.",
+    "3. Add the mussels, cover, and steam 5-7 minutes until opened; discard any that stay closed.",
+    "4. Stir in the cream and parsley and serve with bread for the broth."
+  ],
+  "notes": "",
+  "estimated_nutrition": "",
+  "alcohol_used": "- 1 cup dry white wine (required) - How it cooks: the wine is boiled briefly and then steams the mussels about 6 minutes, so a fair amount of alcohol can remain in the broth - Alcohol-free version of this dish: `06_Seafood/steamed_mussels_garlic_tomato_broth.md`",
+  "alcohol_version": ""
+}

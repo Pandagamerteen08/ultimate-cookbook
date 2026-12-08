@@ -1,0 +1,634 @@
+{
+  "category": "Mexican Favorites",
+  "folder": "21_Mexican_Favorites",
+  "description": "Tacos, enchiladas, tamales and other Mexican dishes.",
+  "count": 21,
+  "recipes": [
+    {
+      "file_path": "21_Mexican_Favorites/arroz_con_pollo.md",
+      "file_name": "arroz_con_pollo.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Arroz con Pollo",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "6 bone-in chicken thighs",
+        "2 cups long-grain rice",
+        "1 onion, diced",
+        "1 bell pepper, diced",
+        "3 cloves garlic, minced",
+        "1 tbsp tomato paste",
+        "1 tsp cumin",
+        "1 tsp smoked paprika",
+        "3.5 cups chicken broth",
+        "1 cup frozen peas",
+        "2 tbsp oil",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Season chicken with salt and pepper. Heat oil in a large pot or deep skillet over medium-high heat and brown chicken skin-side down, about 6-8 minutes; remove and set aside.",
+        "2. In the same pot, sauté onion and bell pepper until softened, then add garlic, tomato paste, cumin, and paprika, cooking 1 minute.",
+        "3. Stir in the rice, toasting for 1 minute, then add the broth and bring to a boil.",
+        "4. Nestle the chicken back into the pot, reduce heat to low, cover, and simmer 20-25 minutes until rice is tender and chicken is cooked through.",
+        "5. Stir in peas during the last 5 minutes of cooking."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/beef_barbacoa.md",
+      "file_name": "beef_barbacoa.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Slow Cooker Beef Barbacoa",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "3 lbs beef chuck roast",
+        "3 chipotle peppers in adobo, minced",
+        "4 cloves garlic, minced",
+        "1/4 cup lime juice",
+        "2 tbsp apple cider vinegar",
+        "1 tbsp cumin",
+        "1 tsp oregano",
+        "1 cup beef broth",
+        "2 bay leaves",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Season the chuck roast with salt and pepper and place in a slow cooker.",
+        "2. Blend chipotle peppers, garlic, lime juice, vinegar, cumin, and oregano with a splash of the broth until smooth; pour over the beef.",
+        "3. Add remaining broth and bay leaves.",
+        "4. Cover and cook on Low for 8 hours until the meat shreds easily.",
+        "5. Remove bay leaves, shred the meat with two forks, and toss with the cooking liquid before serving in tacos or burritos."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/beef_enchiladas.md",
+      "file_name": "beef_enchiladas.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Beef Enchiladas",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 lb ground beef",
+        "1 onion, diced",
+        "12 corn tortillas",
+        "2.5 cups red enchilada sauce",
+        "2 cups shredded cheddar",
+        "1 tsp cumin",
+        "Sour cream and cilantro for serving"
+      ],
+      "instructions": [
+        "1. Preheat oven to 375°F (190°C). Brown the ground beef with onion and cumin.",
+        "2. Warm the tortillas to make them pliable.",
+        "3. Fill each tortilla with beef and a little cheese, roll up, and place seam-side down in a baking dish.",
+        "4. Pour enchilada sauce over the top and sprinkle with remaining cheese.",
+        "5. Bake 20-25 minutes until bubbly. Serve with sour cream and cilantro."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/birria_tacos.md",
+      "file_name": "birria_tacos.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Birria Tacos",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "3 lbs beef chuck roast",
+        "4 dried guajillo chilies, seeded",
+        "2 dried ancho chilies, seeded",
+        "1 onion, quartered",
+        "4 cloves garlic",
+        "1 tbsp cumin",
+        "1 tsp oregano",
+        "2 bay leaves",
+        "4 cups beef broth",
+        "12 corn tortillas",
+        "Shredded Oaxaca cheese",
+        "Cilantro and onion for garnish"
+      ],
+      "instructions": [
+        "1. Toast the dried chilies briefly in a dry skillet, then soak in hot water for 15 minutes until softened.",
+        "2. Blend the softened chilies with onion, garlic, cumin, oregano, and a cup of the beef broth until smooth.",
+        "3. Place the beef in a large pot or slow cooker, pour the chili mixture and remaining broth over it, and add bay leaves.",
+        "4. Cook (slow cooker on Low for 8 hours, or simmer covered on the stovetop for 3-4 hours) until the meat shreds easily.",
+        "5. Shred the meat and reserve the flavorful broth (consomé) for dipping.",
+        "6. Dip tortillas in the fat from the top of the broth, fill with meat and cheese, fold and griddle until crispy, then serve with the consomé for dipping, garnished with cilantro and onion."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/carnitas.md",
+      "file_name": "carnitas.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Slow Cooker Pork Carnitas",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "3 lbs pork shoulder, cut into large chunks",
+        "1 orange, juiced (keep the peel)",
+        "4 cloves garlic, minced",
+        "1 tbsp cumin",
+        "1 tsp oregano",
+        "1 bay leaf",
+        "1 cup chicken broth",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Season pork with salt, pepper, cumin, and oregano, and place in a slow cooker.",
+        "2. Add orange juice, orange peel, garlic, bay leaf, and chicken broth.",
+        "3. Cover and cook on Low for 8 hours until very tender.",
+        "4. Remove and discard the orange peel and bay leaf. Shred the pork with two forks.",
+        "5. For crispy edges, spread the shredded pork on a baking sheet and broil for 5-8 minutes until browned in spots."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/cheese_quesadillas_with_mushrooms.md",
+      "file_name": "cheese_quesadillas_with_mushrooms.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Mushroom and Cheese Quesadillas",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "8 flour tortillas",
+        "2 cups shredded Oaxaca or Monterey Jack cheese",
+        "2 cups mushrooms, sliced",
+        "1 tbsp oil",
+        "1 clove garlic, minced",
+        "Salt to taste",
+        "Salsa and sour cream for serving"
+      ],
+      "instructions": [
+        "1. Heat oil in a skillet and sauté mushrooms and garlic until browned and any liquid has evaporated, about 6-7 minutes; season with salt.",
+        "2. Sprinkle cheese and mushrooms over half of each tortilla and fold over.",
+        "3. Cook in a dry skillet over medium heat for 2-3 minutes per side until golden and the cheese is melted.",
+        "4. Cut into wedges and serve with salsa and sour cream."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/chicken_enchiladas_verdes.md",
+      "file_name": "chicken_enchiladas_verdes.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chicken Enchiladas Verdes",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "3 cups cooked, shredded chicken",
+        "12 corn tortillas",
+        "2.5 cups salsa verde",
+        "1 cup sour cream",
+        "2 cups shredded Monterey Jack cheese",
+        "1/4 cup cilantro, chopped",
+        "1 tbsp oil"
+      ],
+      "instructions": [
+        "1. Preheat oven to 375°F (190°C). Blend salsa verde with sour cream until smooth.",
+        "2. Warm tortillas briefly in a dry skillet or microwave to make them pliable.",
+        "3. Mix shredded chicken with a small amount of the sauce, then roll into each tortilla and place seam-side down in a baking dish.",
+        "4. Pour the remaining sauce over the enchiladas and top with cheese.",
+        "5. Bake 20-25 minutes until bubbly. Garnish with cilantro before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/chicken_quesadillas.md",
+      "file_name": "chicken_quesadillas.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chicken and Cheese Quesadillas",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "8 flour tortillas",
+        "2 cups cooked shredded chicken",
+        "2 cups shredded Mexican cheese blend",
+        "1/2 cup salsa",
+        "1 tsp cumin",
+        "1 tbsp oil",
+        "Sour cream for serving"
+      ],
+      "instructions": [
+        "1. Toss the chicken with salsa and cumin.",
+        "2. Fill half of each tortilla with cheese and chicken, and fold over.",
+        "3. Cook in a lightly oiled skillet 2-3 minutes per side until golden and melted.",
+        "4. Cut into wedges and serve with sour cream."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/chicken_tinga_tacos.md",
+      "file_name": "chicken_tinga_tacos.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chicken Tinga Tacos",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "3 cups cooked, shredded chicken",
+        "1 onion, sliced",
+        "3 cloves garlic, minced",
+        "2 chipotle peppers in adobo, minced",
+        "1 can (14 oz) crushed tomatoes",
+        "1 tbsp oil",
+        "Salt to taste",
+        "8 small tortillas",
+        "Avocado, cilantro, and lime for serving"
+      ],
+      "instructions": [
+        "1. Heat oil in a skillet over medium heat and sauté onion until softened, about 5-6 minutes. Add garlic and cook 30 seconds.",
+        "2. Stir in chipotle peppers and crushed tomatoes, and simmer 10 minutes.",
+        "3. Add the shredded chicken and simmer 5-8 more minutes, allowing it to absorb the sauce.",
+        "4. Season with salt.",
+        "5. Warm the tortillas and serve the chicken tinga topped with avocado, cilantro, and a squeeze of lime."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/chilaquiles_verdes.md",
+      "file_name": "chilaquiles_verdes.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chilaquiles Verdes",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "12 corn tortillas, cut into triangles",
+        "Oil for frying",
+        "2.5 cups salsa verde",
+        "1/2 cup Mexican crema or sour cream",
+        "1/2 cup crumbled queso fresco",
+        "4 fried eggs",
+        "1/4 cup cilantro, chopped",
+        "1/4 red onion, sliced"
+      ],
+      "instructions": [
+        "1. Fry the tortilla triangles in batches in hot oil until crisp, about 2-3 minutes; drain on paper towels (or use store-bought tortilla chips).",
+        "2. Warm the salsa verde in a large skillet over medium heat.",
+        "3. Add the fried tortillas to the salsa and toss gently until coated but still slightly crisp, about 1-2 minutes.",
+        "4. Transfer to plates and top with crema, queso fresco, a fried egg, cilantro, and red onion."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/chile_relleno.md",
+      "file_name": "chile_relleno.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chile Relleno",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 poblano peppers",
+        "2 cups shredded Oaxaca or Monterey Jack cheese",
+        "4 eggs, separated",
+        "1/2 cup flour",
+        "Oil for frying",
+        "2 cups salsa roja"
+      ],
+      "instructions": [
+        "1. Char the poblanos over an open flame or under a broiler until blackened, then steam in a covered bowl for 10 minutes and peel off the skins.",
+        "2. Slit each pepper and remove the seeds, keeping the pepper intact. Stuff each with cheese.",
+        "3. Beat the egg whites to stiff peaks, then gently fold in the yolks to make a light batter.",
+        "4. Dredge the stuffed peppers in flour, then dip in the egg batter.",
+        "5. Fry in hot oil until golden on all sides, about 3-4 minutes total, draining on paper towels.",
+        "6. Serve topped with warm salsa roja."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/elote_mexican_street_corn.md",
+      "file_name": "elote_mexican_street_corn.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Elote (Mexican Street Corn)",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 ears corn, husked",
+        "1/3 cup mayonnaise",
+        "1/3 cup Mexican crema (or sour cream)",
+        "1/2 cup crumbled cotija cheese",
+        "1 tsp chili powder",
+        "1/4 cup cilantro, chopped",
+        "Lime wedges"
+      ],
+      "instructions": [
+        "1. Grill the corn over medium-high heat, turning occasionally, for 10-12 minutes until charred in spots.",
+        "2. Mix mayonnaise and crema together.",
+        "3. Brush the grilled corn generously with the mayo-crema mixture.",
+        "4. Sprinkle with cotija cheese, chili powder, and cilantro.",
+        "5. Serve with lime wedges for squeezing over the top."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/enchilada_casserole.md",
+      "file_name": "enchilada_casserole.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chicken Enchilada Casserole",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "2 cups shredded cooked chicken",
+        "8 corn tortillas, torn",
+        "2.5 cups red enchilada sauce",
+        "1 can (15 oz) black beans, drained",
+        "1 cup corn",
+        "2 cups shredded cheese",
+        "1 tsp cumin"
+      ],
+      "instructions": [
+        "1. Preheat oven to 375°F (190°C). Mix chicken, beans, corn, and cumin.",
+        "2. Spread a little sauce in a baking dish, then layer tortillas, filling, sauce, and cheese; repeat.",
+        "3. Bake 25-30 minutes until bubbly."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/esquites.md",
+      "file_name": "esquites.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Esquites (Mexican Corn Salad)",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 cups corn kernels (fresh, or thawed frozen)",
+        "2 tbsp butter",
+        "1/4 cup mayonnaise",
+        "1/4 cup crumbled cotija cheese",
+        "1 tsp chili powder",
+        "1/4 cup cilantro, chopped",
+        "1 tbsp lime juice",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "1. Melt butter in a large skillet over medium-high heat and sauté the corn for 6-8 minutes until charred in spots.",
+        "2. Transfer to a bowl and stir in mayonnaise, cotija, chili powder, cilantro, and lime juice.",
+        "3. Season with salt and serve warm."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/mexican_rice.md",
+      "file_name": "mexican_rice.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Classic Mexican Rice",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "2 cups long-grain rice",
+        "2 tbsp oil",
+        "1/2 onion, diced",
+        "2 cloves garlic, minced",
+        "1 cup tomato sauce",
+        "3 cups chicken broth",
+        "1 tsp cumin",
+        "1/2 cup frozen peas and carrots",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "1. Heat oil in a pot and toast the rice with onion and garlic until the rice is lightly golden, about 3-4 minutes.",
+        "2. Stir in tomato sauce, broth, and cumin.",
+        "3. Bring to a boil, then reduce heat, cover, and simmer 18-20 minutes until the rice is tender.",
+        "4. Stir in peas and carrots during the last 5 minutes. Season with salt."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/mexican_street_tacos.md",
+      "file_name": "mexican_street_tacos.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Mexican Street Tacos (Tacos al Pastor Style)",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1.5 lbs pork shoulder, thinly sliced",
+        "3 tbsp guajillo chili paste (or achiote paste)",
+        "1/4 cup pineapple juice",
+        "2 tbsp lime juice",
+        "2 cloves garlic, minced",
+        "1 tsp cumin",
+        "18 small corn tortillas",
+        "1/2 cup diced pineapple",
+        "1/4 cup diced onion",
+        "Cilantro and lime"
+      ],
+      "instructions": [
+        "1. Whisk together chili paste, pineapple juice, lime juice, garlic, and cumin; marinate the pork for at least 1 hour.",
+        "2. Cook the pork in a hot skillet until browned and cooked through, about 8-10 minutes.",
+        "3. Warm the tortillas and fill with the pork, pineapple, and onion.",
+        "4. Garnish with cilantro and a squeeze of lime."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/pozole_rojo.md",
+      "file_name": "pozole_rojo.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Pozole Rojo",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "3 lbs pork shoulder, cubed",
+        "2 cans (25 oz each) hominy, drained",
+        "4 dried guajillo chilies, seeded",
+        "2 dried ancho chilies, seeded",
+        "1 onion, half chopped and half reserved for garnish",
+        "4 cloves garlic",
+        "8 cups water or chicken broth",
+        "2 bay leaves",
+        "Salt to taste",
+        "Shredded cabbage, radish, and lime for garnish"
+      ],
+      "instructions": [
+        "1. Place the pork in a large pot with water or broth, half the onion, garlic, and bay leaves. Simmer covered for 1.5-2 hours until tender.",
+        "2. Meanwhile, toast the dried chilies briefly, then soak in hot water for 15 minutes until softened.",
+        "3. Blend the softened chilies with a cup of the pork cooking liquid until smooth, then strain.",
+        "4. Stir the chili sauce and hominy into the pot with the pork and simmer 30 more minutes.",
+        "5. Season with salt.",
+        "6. Serve garnished with shredded cabbage, sliced radish, chopped onion, and lime wedges."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/queso_fundido.md",
+      "file_name": "queso_fundido.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Queso Fundido",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 lb chorizo, casings removed",
+        "3 cups shredded Oaxaca or Monterey Jack cheese",
+        "1/4 onion, diced",
+        "Warm flour tortillas for serving"
+      ],
+      "instructions": [
+        "1. Preheat oven to 400°F (200°C). Brown the chorizo with onion in a skillet, breaking it up; drain excess fat.",
+        "2. Spread the cheese in an oven-safe skillet or baking dish, top with the cooked chorizo.",
+        "3. Bake for 10-12 minutes until the cheese is fully melted and bubbly.",
+        "4. Serve immediately with warm tortillas for scooping."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/shrimp_tacos_with_chipotle_slaw.md",
+      "file_name": "shrimp_tacos_with_chipotle_slaw.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Shrimp Tacos with Chipotle Slaw",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "1.5 lbs shrimp, peeled and deveined",
+        "1 tsp chili powder",
+        "1/2 tsp cumin",
+        "1 tbsp oil",
+        "2 cups shredded cabbage",
+        "3 tbsp chipotle aioli (or mayo mixed with adobo sauce)",
+        "8 small corn tortillas",
+        "Lime wedges"
+      ],
+      "instructions": [
+        "1. Toss cabbage with chipotle aioli for the slaw; set aside.",
+        "2. Season shrimp with chili powder and cumin.",
+        "3. Heat oil in a skillet over medium-high heat and cook shrimp 1-2 minutes per side until pink.",
+        "4. Warm the tortillas and assemble tacos with shrimp and slaw, finishing with a squeeze of lime."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/sopes.md",
+      "file_name": "sopes.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Sopes with Beans and Cheese",
+      "servings": "8 sopes",
+      "warning": "",
+      "ingredients": [
+        "2 cups masa harina",
+        "1.25 cups warm water",
+        "1/2 tsp salt",
+        "Oil for frying",
+        "1.5 cups refried beans, warmed",
+        "1 cup shredded lettuce",
+        "1/2 cup crumbled queso fresco",
+        "Salsa and Mexican crema for topping"
+      ],
+      "instructions": [
+        "1. Mix masa harina, water, and salt to form a soft dough. Divide into 8 balls and flatten into thick discs.",
+        "2. Cook on a dry griddle for 2-3 minutes per side until lightly cooked through, then pinch up the edges to form a small rim while still warm.",
+        "3. Fry the sopes briefly in oil until crisp on the bottom.",
+        "4. Top with refried beans, lettuce, queso fresco, salsa, and crema."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "21_Mexican_Favorites/tamales_de_pollo.md",
+      "file_name": "tamales_de_pollo.md",
+      "category": "Mexican Favorites",
+      "subcategory": "",
+      "title": "Chicken Tamales",
+      "servings": "12 tamales",
+      "warning": "",
+      "ingredients": [
+        "24 dried corn husks, soaked in warm water",
+        "2 cups masa harina",
+        "1 cup lard or vegetable shortening",
+        "1.5 cups chicken broth, plus more as needed",
+        "1.5 tsp baking powder",
+        "1 tsp salt",
+        "2 cups cooked, shredded chicken",
+        "1.5 cups salsa roja"
+      ],
+      "instructions": [
+        "1. Soak the dried corn husks in warm water for at least 1 hour until pliable.",
+        "2. Beat the lard until fluffy, then beat in the masa harina, baking powder, and salt.",
+        "3. Gradually add the chicken broth, beating until the dough is light and spreadable (a small piece should float in water when ready).",
+        "4. Toss the shredded chicken with the salsa roja for the filling.",
+        "5. Spread a layer of masa dough on each husk, add a spoonful of filling in the center, and fold the husk to enclose.",
+        "6. Steam the tamales upright in a steamer basket for 60-75 minutes until the masa pulls away easily from the husk."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    }
+  ]
+}

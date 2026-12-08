@@ -1,0 +1,662 @@
+{
+  "category": "Southern Comfort Food",
+  "folder": "34_Southern_Comfort_Food",
+  "description": "Southern comfort food: fried chicken, grits, pies and sides.",
+  "count": 22,
+  "recipes": [
+    {
+      "file_path": "34_Southern_Comfort_Food/brunswick_stew.md",
+      "file_name": "brunswick_stew.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Brunswick Stew",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 lb chopped pulled pork",
+        "2 cups shredded cooked chicken",
+        "1 onion, diced",
+        "2 cups corn",
+        "1 cup lima beans",
+        "1 can (28 oz) crushed tomatoes",
+        "2 potatoes, diced",
+        "3 cups chicken broth",
+        "1/2 cup barbecue sauce",
+        "1 tbsp Worcestershire sauce",
+        "1 tsp hot sauce",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Combine everything in a large pot and bring to a simmer.",
+        "2. Cook uncovered 45-60 minutes, stirring often, until the potatoes are tender and the stew is thick.",
+        "3. Adjust the seasoning with salt, pepper, and hot sauce."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/chicken_and_waffles.md",
+      "file_name": "chicken_and_waffles.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Chicken and Waffles",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "8 chicken tenderloins",
+        "1 cup buttermilk",
+        "1 tbsp hot sauce",
+        "1 cup flour",
+        "1 tsp paprika",
+        "1 tsp garlic powder",
+        "1/2 tsp cayenne",
+        "1 tsp salt",
+        "Oil for frying",
+        "4 waffles",
+        "Maple syrup and butter"
+      ],
+      "instructions": [
+        "1. Marinate the chicken in buttermilk and hot sauce 1 hour or more.",
+        "2. Mix the flour with paprika, garlic powder, cayenne, and salt and dredge the chicken.",
+        "3. Fry in 350°F (175°C) oil 5-6 minutes until deep golden and 165°F (74°C).",
+        "4. Serve on hot waffles with butter and warm syrup."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/chicken_fried_steak.md",
+      "file_name": "chicken_fried_steak.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Chicken Fried Steak with Cream Gravy",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 cube steaks (tenderized)",
+        "1.5 cups flour, divided",
+        "2 eggs, beaten with 1/4 cup milk",
+        "1 tsp paprika",
+        "Oil for frying",
+        "2 cups milk (for gravy)",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Season the flour with salt, pepper, and paprika.",
+        "2. Dredge each steak in flour, dip in the egg wash, then dredge again in flour for a thick crust.",
+        "3. Heat 1/2 inch of oil in a skillet over medium-high heat and fry the steaks 3-4 minutes per side until golden; drain on a rack.",
+        "4. Pour off most of the oil, leaving about 3 tbsp with the browned bits, and whisk in 3 tbsp of the seasoned flour.",
+        "5. Gradually whisk in the milk, simmering until thickened into a gravy. Season with salt and pepper.",
+        "6. Serve the steaks smothered in the cream gravy."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/collard_greens.md",
+      "file_name": "collard_greens.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern-Style Collard Greens",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "2 lbs collard greens, stemmed and chopped",
+        "6 slices bacon or 1 smoked ham hock",
+        "1 onion, diced",
+        "4 cups chicken broth",
+        "1 tbsp apple cider vinegar",
+        "1/2 tsp red pepper flakes",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Cook the bacon (or ham hock) in a large pot until browned, rendering some fat.",
+        "2. Add onion and cook until softened, about 5 minutes.",
+        "3. Add the broth, vinegar, and red pepper flakes, and bring to a simmer.",
+        "4. Add the collard greens in batches, letting each batch wilt down before adding more.",
+        "5. Cover and simmer over low heat for 1-1.5 hours until very tender. Season with salt and pepper before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/creamy_cheese_grits.md",
+      "file_name": "creamy_cheese_grits.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Creamy Cheese Grits",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 cup stone-ground grits",
+        "4 cups water or broth",
+        "1/2 cup heavy cream",
+        "2 tbsp butter",
+        "1.5 cups shredded sharp cheddar",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Bring the water or broth to a boil and slowly whisk in the grits.",
+        "2. Reduce heat and cook 25-30 minutes, stirring often, until thick and creamy.",
+        "3. Stir in the cream, butter, and cheddar until melted; season to taste."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/fried_green_tomatoes.md",
+      "file_name": "fried_green_tomatoes.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Fried Green Tomatoes",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "3 large green tomatoes, sliced 1/2 inch thick",
+        "1/2 cup flour",
+        "2 eggs, beaten",
+        "1/2 cup buttermilk",
+        "1 cup cornmeal",
+        "1 tsp salt",
+        "1/2 tsp black pepper",
+        "Oil for frying",
+        "Remoulade sauce for dipping"
+      ],
+      "instructions": [
+        "1. Season the tomato slices with salt and pepper.",
+        "2. Dredge in flour, dip in the egg and buttermilk mixture, then coat in cornmeal.",
+        "3. Fry in 1/2 inch of 350°F (175°C) oil 2-3 minutes per side until golden; drain on a rack.",
+        "4. Serve with remoulade."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/fried_okra.md",
+      "file_name": "fried_okra.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Fried Okra",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "1 lb okra, sliced 1/2 inch thick",
+        "1 cup buttermilk",
+        "1 cup cornmeal",
+        "1/4 cup flour",
+        "1 tsp salt",
+        "1/2 tsp cayenne",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "1. Soak the okra in buttermilk 15 minutes.",
+        "2. Toss in the cornmeal, flour, salt, and cayenne mixture.",
+        "3. Fry in 350°F (175°C) oil in batches 2-3 minutes until golden and crisp; drain and salt lightly."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/hoppin_john.md",
+      "file_name": "hoppin_john.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Hoppin' John",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 lb dried black-eyed peas, soaked overnight",
+        "8 oz smoked sausage or ham hock",
+        "1 onion, diced",
+        "1 bell pepper, diced",
+        "2 celery stalks, diced",
+        "3 cloves garlic, minced",
+        "4 cups chicken broth",
+        "1.5 cups rice, cooked separately",
+        "Hot sauce",
+        "Sliced green onions"
+      ],
+      "instructions": [
+        "1. Brown the sausage and cook the onion, pepper, celery, and garlic in the drippings 6 minutes.",
+        "2. Add the drained peas and broth and simmer 45-60 minutes until tender.",
+        "3. Serve over the rice with hot sauce and green onions."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/hushpuppies.md",
+      "file_name": "hushpuppies.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Hush Puppies",
+      "servings": "about 20 pieces",
+      "warning": "",
+      "ingredients": [
+        "1.5 cups cornmeal",
+        "1/2 cup flour",
+        "1 tbsp sugar",
+        "1 tbsp baking powder",
+        "1/2 tsp salt",
+        "1 small onion, finely diced",
+        "1 cup buttermilk",
+        "1 egg",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "1. Whisk together cornmeal, flour, sugar, baking powder, and salt in a bowl.",
+        "2. Stir in the diced onion, then add buttermilk and egg, mixing until just combined.",
+        "3. Heat 2-3 inches of oil to 350°F (175°C).",
+        "4. Drop tablespoons of batter into the hot oil and fry in batches for 2-3 minutes until golden brown, turning as needed.",
+        "5. Drain on paper towels and serve warm."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/lemon_icebox_pie.md",
+      "file_name": "lemon_icebox_pie.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Lemon Icebox Pie",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1.5 cups graham cracker crumbs",
+        "6 tbsp melted butter",
+        "1 can (14 oz) sweetened condensed milk",
+        "4 egg yolks",
+        "1/2 cup lemon juice",
+        "1 tbsp lemon zest",
+        "Whipped cream"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C). Mix the crumbs with the butter and press into a pie dish; bake 8 minutes.",
+        "2. Whisk the condensed milk, yolks, lemon juice, and zest until thick.",
+        "3. Pour into the crust and bake 12-15 minutes until set.",
+        "4. Chill at least 4 hours and top with whipped cream."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/peach_cobbler.md",
+      "file_name": "peach_cobbler.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Classic Southern Peach Cobbler",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "6 cups fresh or frozen sliced peaches",
+        "1 cup sugar, divided",
+        "1 tbsp lemon juice",
+        "1 cup all-purpose flour",
+        "1 tbsp baking powder",
+        "1/4 tsp salt",
+        "1 cup milk",
+        "1/2 cup butter, melted",
+        "1 tsp cinnamon"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C). Toss the peaches with 1/2 cup sugar and lemon juice; set aside.",
+        "2. Pour the melted butter into a baking dish.",
+        "3. Whisk together flour, remaining sugar, baking powder, salt, and milk to make a batter, then pour over the melted butter (do not stir).",
+        "4. Spoon the peaches evenly over the batter (again, do not stir — the batter will rise up around the fruit as it bakes).",
+        "5. Sprinkle with cinnamon and bake for 45-50 minutes until golden brown and bubbly."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/pecan_pie.md",
+      "file_name": "pecan_pie.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Classic Pecan Pie",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 unbaked pie crust",
+        "3 eggs",
+        "1 cup light corn syrup",
+        "3/4 cup brown sugar",
+        "1/4 cup melted butter",
+        "1 tsp vanilla",
+        "Pinch of salt",
+        "1.5 cups pecan halves"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C).",
+        "2. Whisk the eggs, corn syrup, brown sugar, butter, vanilla, and salt until smooth.",
+        "3. Scatter the pecans in the crust, pour the filling over, and bake 50-55 minutes until the center is just set.",
+        "4. Cool completely before cutting."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/pimento_cheese.md",
+      "file_name": "pimento_cheese.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Pimento Cheese",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "2 cups shredded sharp cheddar",
+        "4 oz cream cheese, softened",
+        "1/2 cup mayonnaise",
+        "1 jar (4 oz) diced pimentos, drained",
+        "1/2 tsp garlic powder",
+        "1/4 tsp cayenne",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Beat the cream cheese and mayonnaise until smooth.",
+        "2. Fold in the cheddar, pimentos, garlic powder, cayenne, salt, and pepper.",
+        "3. Chill 1 hour and serve on crackers, celery, or sandwiches."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/red_beans_and_rice.md",
+      "file_name": "red_beans_and_rice.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Red Beans and Rice",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 lb dried red kidney beans, soaked overnight",
+        "1 lb andouille sausage, sliced",
+        "1 onion, diced",
+        "1 bell pepper, diced",
+        "2 celery stalks, diced",
+        "4 cloves garlic, minced",
+        "6 cups chicken broth",
+        "2 bay leaves",
+        "1 tsp Cajun seasoning",
+        "Cooked rice for serving"
+      ],
+      "instructions": [
+        "1. Drain the soaked beans. Brown the sausage in a large pot, then remove and set aside.",
+        "2. Add onion, bell pepper, and celery to the pot and cook until softened, about 6-7 minutes. Add garlic and cook 30 seconds.",
+        "3. Add the beans, broth, bay leaves, and Cajun seasoning, and bring to a boil.",
+        "4. Reduce heat and simmer, partially covered, for 1.5-2 hours, stirring occasionally, until the beans are very tender.",
+        "5. Return the sausage to the pot and mash some of the beans against the side of the pot to thicken.",
+        "6. Remove bay leaves and serve over rice."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_banana_pudding.md",
+      "file_name": "southern_banana_pudding.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Banana Pudding",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 box vanilla wafers",
+        "5-6 ripe bananas, sliced",
+        "2 cups milk",
+        "1 can (14 oz) sweetened condensed milk",
+        "1 box (3.4 oz) instant vanilla pudding mix",
+        "1 cup heavy cream, whipped to soft peaks",
+        "1 tsp vanilla extract"
+      ],
+      "instructions": [
+        "1. Whisk together milk, sweetened condensed milk, and pudding mix until thickened, about 2 minutes.",
+        "2. Fold in the whipped cream and vanilla to lighten the pudding.",
+        "3. Layer vanilla wafers, banana slices, and pudding in a trifle dish or individual cups, repeating layers.",
+        "4. Top the final layer with extra wafers.",
+        "5. Chill for at least 4 hours, or overnight, before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_black_eyed_peas.md",
+      "file_name": "southern_black_eyed_peas.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Black-Eyed Peas",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 lb dried black-eyed peas, soaked overnight",
+        "4 slices bacon, chopped",
+        "1 onion, diced",
+        "2 cloves garlic, minced",
+        "5 cups water or chicken broth",
+        "1 bay leaf",
+        "1 tsp salt",
+        "Hot sauce for serving"
+      ],
+      "instructions": [
+        "1. Cook the bacon until crisp; sauté the onion and garlic in the fat 4 minutes.",
+        "2. Add the drained peas, water, and bay leaf and bring to a boil.",
+        "3. Simmer partly covered 45-60 minutes until tender; season with salt.",
+        "4. Serve with hot sauce and cornbread."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_cornbread.md",
+      "file_name": "southern_cornbread.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Classic Southern Skillet Cornbread",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 cup cornmeal",
+        "1 cup all-purpose flour",
+        "1/4 cup sugar",
+        "1 tbsp baking powder",
+        "1/2 tsp salt",
+        "1 cup buttermilk",
+        "2 eggs",
+        "1/3 cup melted butter or bacon fat",
+        "1 tbsp oil (for the skillet)"
+      ],
+      "instructions": [
+        "1. Preheat oven to 425°F (220°C) with a cast-iron skillet inside to heat up.",
+        "2. Whisk together cornmeal, flour, sugar, baking powder, and salt.",
+        "3. In a separate bowl, whisk buttermilk, eggs, and melted butter, then combine with the dry ingredients.",
+        "4. Carefully remove the hot skillet, add the oil, swirl to coat, and pour in the batter (it should sizzle).",
+        "5. Bake for 20-25 minutes until golden and a toothpick comes out clean."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_fried_cabbage.md",
+      "file_name": "southern_fried_cabbage.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Fried Cabbage",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 head cabbage, chopped",
+        "6 slices bacon, chopped",
+        "1 onion, sliced",
+        "2 cloves garlic, minced",
+        "1/2 cup chicken broth",
+        "Salt and pepper",
+        "Pinch of red pepper flakes"
+      ],
+      "instructions": [
+        "1. Cook the bacon until crisp; remove, leaving the fat.",
+        "2. Sauté the onion 4 minutes, add garlic, then the cabbage and broth.",
+        "3. Cook covered 10 minutes, then uncovered 10 minutes until tender and lightly browned.",
+        "4. Season and top with the bacon."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_fried_chicken.md",
+      "file_name": "southern_fried_chicken.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Crispy Southern Fried Chicken",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 whole chicken, cut into pieces",
+        "2 cups buttermilk",
+        "1 tbsp hot sauce",
+        "2 cups all-purpose flour",
+        "1 tbsp paprika",
+        "1 tbsp garlic powder",
+        "1 tsp cayenne pepper",
+        "Salt and pepper",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "1. Marinate the chicken pieces in buttermilk and hot sauce for at least 2 hours, or overnight.",
+        "2. Mix flour with paprika, garlic powder, cayenne, salt, and pepper in a shallow dish.",
+        "3. Remove chicken from the buttermilk, letting excess drip off, and dredge thoroughly in the seasoned flour.",
+        "4. Heat 2-3 inches of oil in a heavy pot to 325-350°F (163-175°C).",
+        "5. Fry the chicken in batches for 12-15 minutes per side (dark meat) or 10-12 minutes (white meat), until deep golden and internal temp reaches 165°F (74°C).",
+        "6. Drain on a wire rack and serve hot."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_green_beans_bacon.md",
+      "file_name": "southern_green_beans_bacon.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern-Style Green Beans with Bacon",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "2 lbs fresh green beans, trimmed",
+        "6 slices bacon, chopped",
+        "1 onion, diced",
+        "3 cloves garlic, minced",
+        "2 cups chicken broth",
+        "1 tsp sugar",
+        "1 tsp salt",
+        "1/2 tsp black pepper"
+      ],
+      "instructions": [
+        "1. Cook the bacon until crisp; remove, leaving the fat.",
+        "2. Sauté the onion 4 minutes and add the garlic.",
+        "3. Add the beans, broth, sugar, salt, and pepper and simmer covered 40-45 minutes until very tender.",
+        "4. Top with the bacon."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/southern_smothered_pork_chops.md",
+      "file_name": "southern_smothered_pork_chops.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Smothered Pork Chops",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 bone-in pork chops",
+        "1/2 cup flour, divided",
+        "2 tbsp oil",
+        "1 onion, sliced",
+        "2 cups chicken broth",
+        "1 tsp garlic powder",
+        "1 tsp paprika",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Season the chops with salt, pepper, garlic powder, and paprika, then dredge in half the flour.",
+        "2. Heat oil in a skillet over medium-high heat and brown the chops 3-4 minutes per side; remove and set aside.",
+        "3. Add onion to the pan and cook until softened, then whisk in the remaining flour and cook 1 minute.",
+        "4. Gradually whisk in the chicken broth, scraping up browned bits, and simmer until thickened.",
+        "5. Return the chops to the pan, cover, and simmer 20-25 minutes until tender.",
+        "6. Serve with the gravy over mashed potatoes or rice."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "34_Southern_Comfort_Food/sweet_potato_pie.md",
+      "file_name": "sweet_potato_pie.md",
+      "category": "Southern Comfort Food",
+      "subcategory": "",
+      "title": "Southern Sweet Potato Pie",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 unbaked pie crust",
+        "2 cups mashed baked sweet potato",
+        "3/4 cup brown sugar",
+        "1/2 cup evaporated milk",
+        "2 eggs",
+        "4 tbsp melted butter",
+        "1 tsp cinnamon",
+        "1/2 tsp nutmeg",
+        "1 tsp vanilla"
+      ],
+      "instructions": [
+        "1. Preheat oven to 350°F (175°C).",
+        "2. Whisk the sweet potato with the sugar, milk, eggs, butter, spices, and vanilla until smooth.",
+        "3. Pour into the crust and bake 50-55 minutes until set.",
+        "4. Cool completely before slicing."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    }
+  ]
+}

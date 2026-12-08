@@ -1,0 +1,25 @@
+{
+  "file_path": "02_Breakfast/classic_scrambled_eggs.md",
+  "file_name": "classic_scrambled_eggs.md",
+  "category": "Breakfast",
+  "subcategory": "",
+  "title": "Classic Fluffy Scrambled Eggs",
+  "servings": "2",
+  "warning": "",
+  "ingredients": [
+    "4 eggs",
+    "2 tbsp milk",
+    "1 tbsp butter",
+    "Salt and pepper"
+  ],
+  "instructions": [
+    "1. Whisk eggs with milk, salt, and pepper until well combined.",
+    "2. Melt butter in a non-stick skillet over medium-low heat.",
+    "3. Pour in the eggs and let sit a few seconds, then gently push and fold with a spatula, cooking slowly.",
+    "4. Remove from heat while still slightly wet — they'll finish cooking off the heat. Serve immediately."
+  ],
+  "notes": "",
+  "estimated_nutrition": "",
+  "alcohol_used": "",
+  "alcohol_version": ""
+}

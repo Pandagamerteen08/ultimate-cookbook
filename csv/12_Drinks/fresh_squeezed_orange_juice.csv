@@ -1,0 +1,15 @@
+file_path,file_name,category,subcategory,title,servings,warning,ingredients,instructions,notes,estimated_nutrition,alcohol_used,alcohol_version,raw_markdown
+12_Drinks/fresh_squeezed_orange_juice.md,fresh_squeezed_orange_juice.md,Drinks,,Fresh-Squeezed Orange Juice,4,,"- 8-10 large oranges, halved","1. Juice the oranges using a citrus juicer or reamer. 2. Strain out seeds and excess pulp if desired. 3. Serve immediately over ice, or chill for later.",,,,,"# Fresh-Squeezed Orange Juice
+
+**Servings:** 4
+
+## Ingredients
+
+- 8-10 large oranges, halved
+
+## Instructions
+
+1. Juice the oranges using a citrus juicer or reamer.
+2. Strain out seeds and excess pulp if desired.
+3. Serve immediately over ice, or chill for later.
+"

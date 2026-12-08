@@ -1,0 +1,600 @@
+{
+  "category": "Salads",
+  "folder": "09_Salads",
+  "description": "Salads, from classic to hearty: chicken, tuna, pasta, slaws and more.",
+  "count": 21,
+  "recipes": [
+    {
+      "file_path": "09_Salads/asian_chicken_salad.md",
+      "file_name": "asian_chicken_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Asian Chicken Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 cups shredded napa cabbage",
+        "2 cups cooked, shredded chicken",
+        "1 carrot, julienned",
+        "1/4 cup sliced almonds, toasted",
+        "2 green onions, sliced",
+        "3 tbsp rice vinegar",
+        "2 tbsp soy sauce",
+        "1 tbsp honey",
+        "1 tsp sesame oil",
+        "2 tbsp oil"
+      ],
+      "instructions": [
+        "1. Combine cabbage, chicken, carrot, almonds, and green onions in a large bowl.",
+        "2. Whisk together rice vinegar, soy sauce, honey, sesame oil, and oil for the dressing.",
+        "3. Toss the salad with the dressing just before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/broccoli_salad.md",
+      "file_name": "broccoli_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Bacon Broccoli Salad",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "4 cups broccoli florets, chopped small",
+        "6 slices bacon, cooked and crumbled",
+        "1/2 red onion, diced",
+        "1/2 cup dried cranberries",
+        "1/2 cup sunflower seeds",
+        "3/4 cup mayonnaise",
+        "2 tbsp apple cider vinegar",
+        "2 tbsp sugar"
+      ],
+      "instructions": [
+        "1. Combine broccoli, bacon, red onion, cranberries, and sunflower seeds in a large bowl.",
+        "2. Whisk together mayonnaise, vinegar, and sugar for the dressing.",
+        "3. Toss the salad with the dressing and chill for at least 30 minutes before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/caesar_salad.md",
+      "file_name": "caesar_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Caesar Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "1 head romaine lettuce, chopped",
+        "1/2 cup parmesan cheese, shaved",
+        "1 cup croutons",
+        "1/2 cup mayonnaise",
+        "2 tbsp lemon juice",
+        "1 tbsp Dijon mustard",
+        "2 cloves garlic, minced",
+        "1 tsp Worcestershire sauce",
+        "2 tbsp parmesan (for dressing)",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "1. Whisk together mayonnaise, lemon juice, Dijon mustard, garlic, Worcestershire sauce, and 2 tbsp parmesan for the dressing. Season with salt and pepper.",
+        "2. Toss the romaine lettuce with the dressing until evenly coated.",
+        "3. Top with shaved parmesan and croutons, then serve immediately."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/caprese_salad.md",
+      "file_name": "caprese_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Caprese Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 large ripe tomatoes, sliced",
+        "8 oz fresh mozzarella, sliced",
+        "Fresh basil leaves",
+        "3 tbsp olive oil",
+        "1 tbsp balsamic glaze",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Arrange alternating slices of tomato and mozzarella on a platter.",
+        "2. Tuck basil leaves between the slices.",
+        "3. Drizzle with olive oil and balsamic glaze.",
+        "4. Season with salt and pepper before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/chickpea_salad.md",
+      "file_name": "chickpea_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Mediterranean Chickpea Salad",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "2 cans (15 oz each) chickpeas, drained",
+        "1 cucumber, diced",
+        "1 cup cherry tomatoes, halved",
+        "1/4 red onion, diced",
+        "1/4 cup fresh parsley, chopped",
+        "3 tbsp olive oil",
+        "2 tbsp lemon juice",
+        "1 tsp cumin",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Combine chickpeas, cucumber, tomatoes, red onion, and parsley in a large bowl.",
+        "2. Whisk together olive oil, lemon juice, cumin, salt, and pepper.",
+        "3. Toss the salad with the dressing and chill for at least 20 minutes before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/classic_chicken_salad.md",
+      "file_name": "classic_chicken_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Chicken Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "3 cups cooked chicken, diced",
+        "1/2 cup mayonnaise",
+        "1 celery stalk, diced",
+        "1/2 cup halved grapes",
+        "1/4 cup chopped pecans",
+        "1 tbsp lemon juice",
+        "1 tsp Dijon mustard",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Whisk mayonnaise, lemon juice, mustard, salt, and pepper.",
+        "2. Fold in chicken, celery, grapes, and pecans.",
+        "3. Chill 30 minutes and serve on greens or bread."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/classic_tuna_salad.md",
+      "file_name": "classic_tuna_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Tuna Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "2 cans (5 oz each) tuna, drained",
+        "1/4 cup mayonnaise",
+        "1 celery stalk, finely diced",
+        "2 tbsp minced red onion",
+        "1 tbsp pickle relish",
+        "1 tsp lemon juice",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Flake the tuna into a bowl.",
+        "2. Stir in mayonnaise, celery, onion, relish, and lemon juice.",
+        "3. Season with salt and pepper and chill before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/cobb_salad.md",
+      "file_name": "cobb_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Cobb Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "6 cups chopped romaine lettuce",
+        "2 cups cooked chicken breast, diced",
+        "4 slices bacon, cooked and crumbled",
+        "2 hard-boiled eggs, sliced",
+        "1 avocado, diced",
+        "1 cup cherry tomatoes, halved",
+        "1/2 cup blue cheese crumbles",
+        "Ranch or vinaigrette dressing"
+      ],
+      "instructions": [
+        "1. Arrange the lettuce as a base on a large platter or in individual bowls.",
+        "2. Arrange the chicken, bacon, eggs, avocado, tomatoes, and blue cheese in rows on top.",
+        "3. Drizzle with your dressing of choice just before serving, or serve on the side."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/coleslaw.md",
+      "file_name": "coleslaw.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Creamy Coleslaw",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 bag (14 oz) coleslaw mix (or 6 cups shredded cabbage and carrots)",
+        "3/4 cup mayonnaise",
+        "2 tbsp apple cider vinegar",
+        "2 tbsp sugar",
+        "1 tsp celery seed",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Whisk together mayonnaise, vinegar, sugar, celery seed, salt, and pepper.",
+        "2. Toss the coleslaw mix with the dressing until evenly coated.",
+        "3. Chill for at least 1 hour before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/cucumber_tomato_onion_salad.md",
+      "file_name": "cucumber_tomato_onion_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Cucumber Tomato Onion Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "3 cucumbers, sliced",
+        "3 tomatoes, cut in wedges",
+        "1/2 red onion, thinly sliced",
+        "3 tbsp olive oil",
+        "2 tbsp white vinegar",
+        "1 tsp sugar",
+        "1 tbsp chopped dill or parsley",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Whisk olive oil, vinegar, sugar, salt, and pepper.",
+        "2. Toss cucumbers, tomatoes, and onion with the dressing and herbs.",
+        "3. Let sit 15 minutes before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/greek_salad.md",
+      "file_name": "greek_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Greek Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 cups romaine lettuce, chopped",
+        "1 cucumber, diced",
+        "1 cup cherry tomatoes, halved",
+        "1/2 red onion, thinly sliced",
+        "1/2 cup kalamata olives",
+        "1/2 cup feta cheese, cubed",
+        "3 tbsp olive oil",
+        "1 tbsp red wine vinegar",
+        "1 tsp dried oregano",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "1. Combine lettuce, cucumber, tomatoes, red onion, olives, and feta in a large bowl.",
+        "2. Whisk together olive oil, red wine vinegar, oregano, salt, and pepper.",
+        "3. Drizzle the dressing over the salad and toss gently before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/italian_chopped_salad.md",
+      "file_name": "italian_chopped_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Italian Chopped Salad",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1 head romaine, chopped",
+        "1/2 cup diced salami",
+        "1/2 cup diced provolone",
+        "1 cup chickpeas, drained",
+        "1 cup cherry tomatoes, halved",
+        "1/4 red onion, thinly sliced",
+        "1/2 cup sliced pepperoncini",
+        "1/3 cup Italian vinaigrette"
+      ],
+      "instructions": [
+        "1. Combine all the ingredients except the dressing in a large bowl.",
+        "2. Toss with the vinaigrette just before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/kale_caesar_salad.md",
+      "file_name": "kale_caesar_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Kale Caesar Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "6 cups chopped curly kale, massaged with a little olive oil",
+        "1/2 cup shaved Parmesan",
+        "1 cup croutons",
+        "1/2 cup Caesar dressing"
+      ],
+      "instructions": [
+        "1. Massage the kale with a little olive oil for 2-3 minutes until softened.",
+        "2. Toss the kale with Caesar dressing until evenly coated.",
+        "3. Top with Parmesan and croutons before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/orzo_salad.md",
+      "file_name": "orzo_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Mediterranean Orzo Salad",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "1.5 cups orzo pasta",
+        "1 cucumber, diced",
+        "1 cup cherry tomatoes, halved",
+        "1/2 cup kalamata olives",
+        "1/2 cup crumbled feta",
+        "1/4 red onion, diced",
+        "3 tbsp olive oil",
+        "2 tbsp lemon juice",
+        "1 tsp dried oregano",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Cook orzo according to package directions; drain and cool.",
+        "2. Combine orzo, cucumber, tomatoes, olives, feta, and red onion in a large bowl.",
+        "3. Whisk together olive oil, lemon juice, oregano, salt, and pepper.",
+        "4. Toss the salad with the dressing and chill before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/pasta_salad.md",
+      "file_name": "pasta_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Italian Pasta Salad",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 lb rotini pasta",
+        "1 cup cherry tomatoes, halved",
+        "1 cucumber, diced",
+        "1/2 cup black olives, sliced",
+        "1/2 cup mozzarella pearls or cubed cheese",
+        "1/2 cup Italian dressing",
+        "1/4 cup fresh basil, chopped"
+      ],
+      "instructions": [
+        "1. Cook pasta until al dente; drain and cool.",
+        "2. Combine pasta, tomatoes, cucumber, olives, and cheese in a large bowl.",
+        "3. Toss with Italian dressing and fresh basil.",
+        "4. Chill for at least 1 hour before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/potato_salad.md",
+      "file_name": "potato_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Southern Potato Salad",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "4 lbs potatoes, cubed and boiled until tender",
+        "4 hard-boiled eggs, chopped",
+        "1/2 cup celery, diced",
+        "1/2 onion, diced",
+        "1 cup mayonnaise",
+        "2 tbsp yellow mustard",
+        "2 tbsp sweet pickle relish",
+        "Salt and pepper",
+        "Paprika for garnish"
+      ],
+      "instructions": [
+        "1. Combine cooled potatoes, eggs, celery, and onion in a large bowl.",
+        "2. Whisk together mayonnaise, mustard, and relish, and fold into the salad.",
+        "3. Season with salt and pepper.",
+        "4. Chill for at least 1 hour, and sprinkle with paprika before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/southwest_chicken_salad.md",
+      "file_name": "southwest_chicken_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Southwest Chicken Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "4 cups chopped romaine lettuce",
+        "2 cups cooked chicken breast, diced",
+        "1 cup black beans, drained",
+        "1 cup corn kernels",
+        "1 cup cherry tomatoes, halved",
+        "1/2 cup shredded cheddar",
+        "1/4 cup cilantro, chopped",
+        "1/3 cup ranch dressing",
+        "1 tbsp lime juice",
+        "1/2 tsp chili powder"
+      ],
+      "instructions": [
+        "1. Combine lettuce, chicken, black beans, corn, tomatoes, cheese, and cilantro in a large bowl.",
+        "2. Whisk together ranch dressing, lime juice, and chili powder.",
+        "3. Pour the dressing over the salad and toss to combine before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/spinach_strawberry_salad.md",
+      "file_name": "spinach_strawberry_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Spinach Strawberry Salad",
+      "servings": "4",
+      "warning": "",
+      "ingredients": [
+        "6 cups baby spinach",
+        "2 cups strawberries, sliced",
+        "1/3 cup candied pecans",
+        "1/2 cup crumbled feta",
+        "1/4 red onion, thinly sliced",
+        "3 tbsp olive oil",
+        "2 tbsp balsamic vinegar",
+        "1 tbsp honey"
+      ],
+      "instructions": [
+        "1. Combine spinach, strawberries, pecans, feta, and red onion in a large bowl.",
+        "2. Whisk together olive oil, balsamic vinegar, and honey for the dressing.",
+        "3. Toss the salad with the dressing just before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/three_bean_salad.md",
+      "file_name": "three_bean_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Three Bean Salad",
+      "servings": "8",
+      "warning": "",
+      "ingredients": [
+        "1 can (15 oz) green beans, drained",
+        "1 can (15 oz) kidney beans, drained",
+        "1 can (15 oz) garbanzo beans, drained",
+        "1/2 red onion, diced",
+        "1/3 cup apple cider vinegar",
+        "1/4 cup sugar",
+        "1/4 cup oil",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "1. Combine all the beans and red onion in a large bowl.",
+        "2. Whisk together vinegar, sugar, and oil for the dressing.",
+        "3. Toss the salad with the dressing, season with salt and pepper, and chill at least 2 hours before serving."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/waldorf_salad.md",
+      "file_name": "waldorf_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Classic Waldorf Salad",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "3 apples, diced",
+        "2 cups seedless grapes, halved",
+        "1 cup celery, diced",
+        "1 cup walnuts, chopped",
+        "3/4 cup mayonnaise",
+        "1 tbsp lemon juice",
+        "1 tbsp honey",
+        "Lettuce leaves for serving"
+      ],
+      "instructions": [
+        "1. Toss the diced apples with lemon juice to prevent browning.",
+        "2. Combine apples, grapes, celery, and walnuts in a large bowl.",
+        "3. Whisk mayonnaise and honey together, and fold into the salad.",
+        "4. Serve over lettuce leaves, chilled."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    },
+    {
+      "file_path": "09_Salads/watermelon_feta_salad.md",
+      "file_name": "watermelon_feta_salad.md",
+      "category": "Salads",
+      "subcategory": "",
+      "title": "Watermelon Feta Salad",
+      "servings": "6",
+      "warning": "",
+      "ingredients": [
+        "6 cups cubed watermelon",
+        "1 cup crumbled feta",
+        "1/4 cup fresh mint, chopped",
+        "2 tbsp olive oil",
+        "1 tbsp lime juice",
+        "1/4 red onion, thinly sliced (optional)"
+      ],
+      "instructions": [
+        "1. Combine watermelon, feta, mint, and red onion (if using) in a large bowl.",
+        "2. Drizzle with olive oil and lime juice.",
+        "3. Toss gently and serve chilled."
+      ],
+      "notes": "",
+      "estimated_nutrition": "",
+      "alcohol_used": "",
+      "alcohol_version": ""
+    }
+  ]
+}
